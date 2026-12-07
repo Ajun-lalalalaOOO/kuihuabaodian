@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "bb6597e367803ac7",
@@ -192,11 +191,12 @@
   },
   "active": "64e7f3346bce2c7d",
   "lastOpenFiles": [
-    "未命名.md",
+    "s-plane.svg",
     "自動控制第五章｜從極點讀出響應，再檢查追蹤誤差.md",
+    "新建 文本文档.txt",
+    "未命名.md",
     "MANBO.md",
     "2026-12-03.md",
-    "MANBO",
-    "新建 文本文档.txt"
+    "MANBO"
   ]
 }
