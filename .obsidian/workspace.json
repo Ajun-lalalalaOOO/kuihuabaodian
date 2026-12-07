@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#自動控制第五章｜從極點讀出響應，再檢查追蹤誤差",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,7 +79,8 @@
               "title": "书签"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -189,9 +190,10 @@
       "bases:新建数据库": false
     }
   },
-  "active": "64e7f3346bce2c7d",
+  "active": "ba5e067b4e6d6c20",
   "lastOpenFiles": [
     "未命名.md",
+    "control-ch05-independent.md",
     "MANBO.md",
     "2026-12-03.md",
     "MANBO",
