@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 330" width="100%" height="auto">
+  <style>
+    .axis { stroke: #1f2328; stroke-width: 1.5; fill: none; }
+    .circle { stroke: #1f2328; stroke-width: 1.8; fill: none; }
+    .arrow { stroke: #1f2328; stroke-width: 1.4; fill: none; }
+    .fill-color { fill: #1f2328; }
+    .label { fill: #1f2328; font-family: "Times New Roman", "STIX Two Math", serif; font-size: 18px; }
+    .italic { font-style: italic; }
+    .sub { font-size: 12px; }
+    .cjk { font-family: "Noto Serif TC", "PingFang TC", "Microsoft JhengHei", serif; font-size: 17px; }
+    @media (prefers-color-scheme: dark) {
+      .axis, .circle, .arrow { stroke: #e6edf3; }
+      .fill-color, .label, .cjk { fill: #e6edf3; }
+    }
+  </style>
+
+  <!-- 座標軸 -->
+  <line x1="65" y1="195" x2="355" y2="195" class="axis" />
+  <polygon points="355,191 365,195 355,199" class="fill-color" />
+  <line x1="220" y1="315" x2="220" y2="35" class="axis" />
+  <polygon points="216,35 220,25 224,35" class="fill-color" />
+
+  <!-- 同心圓 (ω_n1, ω_n2, ω_n3) -->
+  <circle cx="220" cy="195" r="32" class="circle" />
+  <circle cx="220" cy="195" r="64" class="circle" />
+  <circle cx="220" cy="195" r="96" class="circle" />
+
+  <!-- 半徑箭頭 ω_n1 (135度) -->
+  <line x1="220" y1="195" x2="197.4" y2="172.4" class="arrow" />
+  <polygon points="203.8,173.1 195.3,170.3 198.1,178.8" class="fill-color" />
+
+  <!-- 半徑箭頭 ω_n2 (45度) -->
+  <line x1="220" y1="195" x2="265.3" y2="149.7" class="arrow" />
+  <polygon points="258.9,150.4 267.4,147.6 264.6,156.1" class="fill-color" />
+
+  <!-- 半徑箭頭 ω_n3 (-45度) -->
+  <line x1="220" y1="195" x2="287.9" y2="262.9" class="arrow" />
+  <polygon points="287.2,256.5 290.0,265.0 281.5,262.2" class="fill-color" />
+
+  <!-- 文字標註 -->
+  <text x="208" y="18" class="label italic">jω</text>
+  <text x="370" y="200" class="label italic">σ</text>
+  <text x="285" y="92" class="label"><tspan class="italic">s</tspan><tspan class="cjk"> − 平面</tspan></text>
+
+  <text x="20" y="102" class="label">(<tspan class="italic">ω</tspan><tspan dy="4" class="sub"><tspan class="italic">n</tspan>3</tspan><tspan dy="-4"> &gt; </tspan><tspan class="italic">ω</tspan><tspan dy="4" class="sub"><tspan class="italic">n</tspan>2</tspan><tspan dy="-4"> &gt; </tspan><tspan class="italic">ω</tspan><tspan dy="4" class="sub"><tspan class="italic">n</tspan>1</tspan><tspan dy="-4">)</tspan></text>
+
+  <text x="172" y="162" class="label"><tspan class="italic">ω</tspan><tspan dy="4" class="sub"><tspan class="italic">n</tspan>1</tspan></text>
+  <text x="268" y="142" class="label"><tspan class="italic">ω</tspan><tspan dy="4" class="sub"><tspan class="italic">n</tspan>2</tspan></text>
+  <text x="294" y="274" class="label"><tspan class="italic">ω</tspan><tspan dy="4" class="sub"><tspan class="italic">n</tspan>3</tspan></text>
+</svg>
