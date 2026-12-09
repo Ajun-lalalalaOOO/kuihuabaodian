@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "自動控制第五章｜從極點讀出響應，再檢查追蹤誤差.md",
+                "file": "01 頻率響應與波德圖.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "自動控制第五章｜從極點讀出響應，再檢查追蹤誤差"
+              "title": "01 頻率響應與波德圖"
             }
           }
         ]
@@ -191,20 +191,27 @@
   },
   "active": "64e7f3346bce2c7d",
   "lastOpenFiles": [
-    "fig5 1.svg",
+    "02 負回授與穩定性.md",
+    "01 頻率響應與波德圖.md",
+    "SVG/01-pole-zero.svg",
+    "SVG/03-rc-pole-zero.svg",
+    "SVG/03-rc-pole.svg",
+    "SVG/03-feedback-gain.svg",
+    "SVG/03-compensated-gain.svg",
+    "SVG/02-two-pole-locus.svg",
+    "SVG/02-phase-crossover.svg",
+    "SVG/02-feedback-loop.svg",
+    "SVG/01-single-factor.svg",
+    "SVG/01-rhp-zeros.svg",
+    "SVG",
+    "新建文件夹",
     "自動控制第五章｜從極點讀出響應，再檢查追蹤誤差.md",
+    "03 回授設計與頻率補償.md",
+    "file:C:/Users/jjtun/AppData/Local/Temp/f6c43571-109b-4b88-9d47-d3b174ccba7c_自動控制課堂筆記_SVG版.zip.自動控制課堂筆記_SVG版.zip/自動控制課堂筆記_SVG版/01 頻率響應與波德圖.md",
+    "第一份_頻率響應與波德圖_原圖重讀.md",
     "2026-12-03.md",
-    "fig5.svg",
     "fig2.md",
-    "fig2.svg",
-    "fig4.svg",
-    "fig3.svg",
-    "fig1.svg",
-    "fig4 - 副本.svg",
     "未命名.md",
-    "fig3 - 副本.svg",
-    "fig2 - 副本.svg",
-    "s-plane - 副本.svg",
     "新建 文本文档.txt",
     "MANBO.md",
     "MANBO"
