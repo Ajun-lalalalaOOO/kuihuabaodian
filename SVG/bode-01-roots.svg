@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="408" viewBox="0 0 800 408" role="img" aria-labelledby="ttl desc"><title id="ttl">從根的位置，找到波德圖的轉角</title><desc id="desc">零點在負一百或正一百，轉角都在一百弧度每秒。左半平面零點相位為正，右半平面為負。</desc>
+<rect x="0" y="0" width="800" height="408" rx="16" fill="#101D2B"/>
+<g font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, PingFang TC, Heiti TC, DejaVu Sans, sans-serif">
+<text x="30.00" y="43.00" fill="#F2F7FC" font-size="25" text-anchor="start" font-weight="700">從根的位置，找到波德圖的轉角</text>
+<text x="769.00" y="42.00" fill="#62E3CE" font-size="16" text-anchor="end" font-weight="600">BODE   /   01</text>
+<rect x="32" y="78" width="355" height="154" rx="9" fill="#122E36"/>
+<rect x="413" y="78" width="355" height="154" rx="9" fill="#302633"/>
+<text x="60.00" y="110.00" fill="#62E3CE" font-size="18" text-anchor="start" font-weight="450">左半平面</text>
+<text x="740.00" y="110.00" fill="#FFCA75" font-size="18" text-anchor="end" font-weight="450">右半平面</text>
+<path d="M50.00 173.00 L749.00 173.00" fill="none" stroke="#B0C1D5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M749.00 173.00 L741.98 176.84" fill="none" stroke="#B0C1D5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M749.00 173.00 L741.98 169.16" fill="none" stroke="#B0C1D5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M400.00 245.00 L400.00 65.00" fill="none" stroke="#B0C1D5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M400.00 65.00 L403.84 72.02" fill="none" stroke="#B0C1D5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M400.00 65.00 L396.16 72.02" fill="none" stroke="#B0C1D5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="416.00" y="84.00" fill="#B0C1D5" font-size="17" text-anchor="start" font-weight="450">jω</text>
+<text x="749.00" y="155.00" fill="#B0C1D5" font-size="19" text-anchor="end" font-weight="450">σ</text>
+<text x="410.00" y="198.00" fill="#B0C1D5" font-size="18" text-anchor="start" font-weight="450">0</text>
+<circle cx="183.00" cy="173.00" r="9" fill="#101D2B" stroke="#62E3CE" stroke-width="3"/>
+<text x="183.00" y="211.00" fill="#62E3CE" font-size="21" text-anchor="middle" font-weight="600">−100</text>
+<text x="183.00" y="153.00" fill="#F2F7FC" font-size="21" text-anchor="middle" font-weight="600">1 + s / 100</text>
+<path d="M183.00 245.00 L282.82 275.00" fill="none" stroke="#62E3CE" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M282.82 275.00 L274.99 276.65" fill="none" stroke="#62E3CE" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M282.82 275.00 L277.20 269.31" fill="none" stroke="#62E3CE" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="617.00" cy="173.00" r="9" fill="#101D2B" stroke="#FFCA75" stroke-width="3"/>
+<text x="617.00" y="211.00" fill="#FFCA75" font-size="21" text-anchor="middle" font-weight="600">+100</text>
+<text x="617.00" y="153.00" fill="#F2F7FC" font-size="21" text-anchor="middle" font-weight="600">1 − s / 100</text>
+<path d="M617.00 245.00 L517.18 275.00" fill="none" stroke="#FFCA75" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M517.18 275.00 L522.80 269.31" fill="none" stroke="#FFCA75" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M517.18 275.00 L525.01 276.65" fill="none" stroke="#FFCA75" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="123" y="279" width="554" height="56" rx="9" fill="#17293A"/>
+<text x="400.00" y="315.00" fill="#F2F7FC" font-size="21" text-anchor="middle" font-weight="600">兩者的轉角都是  ω₀ = 100 rad/s</text>
+<path d="M30.00 356.00 L770.00 356.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="30.00" y="388.00" fill="#B0C1D5" font-size="17" text-anchor="start" font-weight="450">○ 表示零點。橫軸 σ 保留正負號，波德圖的轉角取這個實根到原點的距離。</text>
+</g></svg>

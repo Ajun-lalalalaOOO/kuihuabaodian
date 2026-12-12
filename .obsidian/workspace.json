@@ -11,14 +11,10 @@
             "id": "64e7f3346bce2c7d",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "01 頻率響應與波德圖.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "01 頻率響應與波德圖"
+              "title": "新标签页"
             }
           },
           {
@@ -35,8 +31,7 @@
               "title": "ai_app"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -205,8 +200,9 @@
       "bases:新建数据库": false
     }
   },
-  "active": "c829b967487536af",
+  "active": "64e7f3346bce2c7d",
   "lastOpenFiles": [
+    "file:C:/Users/jjtun/Downloads/ai_app.md",
     "02 負回授與穩定性.md",
     "04 補償設計與米勒效應.md",
     "SVG/04-three-poles.svg",
