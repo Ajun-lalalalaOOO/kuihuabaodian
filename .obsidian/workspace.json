@@ -8,16 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "64e7f3346bce2c7d",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "新标签页"
-            }
-          },
-          {
             "id": "c829b967487536af",
             "type": "leaf",
             "state": {
@@ -200,7 +190,7 @@
       "bases:新建数据库": false
     }
   },
-  "active": "64e7f3346bce2c7d",
+  "active": "c829b967487536af",
   "lastOpenFiles": [
     "file:C:/Users/jjtun/Downloads/ai_app.md",
     "02 負回授與穩定性.md",
