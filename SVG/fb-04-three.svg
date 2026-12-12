@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="465" viewBox="0 0 800 465" role="img" aria-labelledby="ttl desc"><title id="ttl">三重極點的根軌跡與穩定邊界</title><desc id="desc">三根從負十出發，其中兩根在 K 等於八時到達虛軸。示意的虛軸交點為正負 j17.32。</desc>
+<rect x="0" y="0" width="800" height="465" rx="16" fill="#101D2B"/>
+<g font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, PingFang TC, Heiti TC, DejaVu Sans, sans-serif">
+<text x="30.00" y="43.00" fill="#F2F7FC" font-size="25" text-anchor="start" font-weight="700">三重極點的根軌跡與穩定邊界</text>
+<text x="769.00" y="42.00" fill="#62E3CE" font-size="16" text-anchor="end" font-weight="600">LOOP   /   04</text>
+<rect x="34" y="83" width="403" height="306" rx="9" fill="#112E37"/>
+<rect x="437" y="83" width="105" height="306" rx="9" fill="#322737"/>
+<path d="M38.00 237.00 L547.00 237.00" fill="none" stroke="#B0C1D5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M547.00 237.00 L539.98 240.84" fill="none" stroke="#B0C1D5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M547.00 237.00 L539.98 233.16" fill="none" stroke="#B0C1D5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M437.00 396.00 L437.00 71.00" fill="none" stroke="#B0C1D5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M437.00 71.00 L440.84 78.02" fill="none" stroke="#B0C1D5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M437.00 71.00 L433.16 78.02" fill="none" stroke="#B0C1D5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="469.00" y="92.00" fill="#B0C1D5" font-size="18" text-anchor="start" font-weight="450">jω</text>
+<text x="523.00" y="261.00" fill="#B0C1D5" font-size="18" text-anchor="start" font-weight="450">σ</text>
+<text x="357.00" y="264.00" fill="#B0C1D5" font-size="18" text-anchor="middle" font-weight="600">−10</text>
+<text x="217.00" y="264.00" fill="#B0C1D5" font-size="18" text-anchor="middle" font-weight="600">−30</text>
+<path d="M367.00 237.00 L451.00 91.51" fill="none" stroke="#62E3CE" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M451.00 91.51 L450.81 99.51" fill="none" stroke="#62E3CE" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M451.00 91.51 L444.17 95.67" fill="none" stroke="#62E3CE" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="437.00" cy="115.76" r="6" fill="#101D2B" stroke="#FFCA75" stroke-width="2.6"/>
+<text x="419.00" y="109.76" fill="#FFCA75" font-size="16" text-anchor="end" font-weight="450">+j17.32</text>
+<path d="M367.00 237.00 L451.00 382.49" fill="none" stroke="#62E3CE" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M451.00 382.49 L444.17 378.33" fill="none" stroke="#62E3CE" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M451.00 382.49 L450.81 374.49" fill="none" stroke="#62E3CE" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="437.00" cy="358.24" r="6" fill="#101D2B" stroke="#FFCA75" stroke-width="2.6"/>
+<text x="419.00" y="352.24" fill="#FFCA75" font-size="16" text-anchor="end" font-weight="450">−j17.32</text>
+<path d="M367.00 237.00 L136.00 237.00" fill="none" stroke="#62E3CE" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M136.00 237.00 L143.02 233.16" fill="none" stroke="#62E3CE" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M136.00 237.00 L143.02 240.84" fill="none" stroke="#62E3CE" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="227.00" cy="237.00" r="6" fill="#101D2B" stroke="#FFCA75" stroke-width="2.6"/>
+<path d="M360.00 230.00 L374.00 244.00" fill="none" stroke="#F2F7FC" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M360.00 244.00 L374.00 230.00" fill="none" stroke="#F2F7FC" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+<text x="112.00" y="116.00" fill="#62E3CE" font-size="18" text-anchor="middle" font-weight="600">左半平面</text>
+<text x="124.00" y="356.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="600">三根皆在左側才會衰減</text>
+<rect x="563" y="85" width="205" height="93" rx="9" fill="#17293A"/>
+<text x="665.00" y="120.00" fill="#62E3CE" font-size="21" text-anchor="middle" font-weight="600">K &lt; 8</text>
+<text x="665.00" y="155.00" fill="#F2F7FC" font-size="18" text-anchor="middle" font-weight="600">衰減</text>
+<rect x="563" y="189" width="205" height="93" rx="9" fill="#17293A"/>
+<text x="665.00" y="224.00" fill="#FFCA75" font-size="21" text-anchor="middle" font-weight="600">K = 8</text>
+<text x="665.00" y="259.00" fill="#F2F7FC" font-size="18" text-anchor="middle" font-weight="600">持續振盪</text>
+<rect x="563" y="293" width="205" height="93" rx="9" fill="#17293A"/>
+<text x="665.00" y="328.00" fill="#FF938D" font-size="21" text-anchor="middle" font-weight="600">K &gt; 8</text>
+<text x="665.00" y="363.00" fill="#F2F7FC" font-size="18" text-anchor="middle" font-weight="600">振幅成長</text>
+<path d="M30.00 413.00 L770.00 413.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="30.00" y="445.00" fill="#B0C1D5" font-size="17" text-anchor="start" font-weight="450">圖取 ω₀ = 10 rad/s。白叉為三重起點，三個黃圈是 K = 8 時的閉迴路極點。</text>
+</g></svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="453" viewBox="0 0 800 453" role="img" aria-labelledby="ttl desc"><title id="ttl">從分壓器看懂負回授</title><desc id="desc">上圖為誤差訊號通過 A，輸出經 β 回到負端。下圖呈現電阻分壓。</desc>
+<rect x="0" y="0" width="800" height="453" rx="16" fill="#101D2B"/>
+<g font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, PingFang TC, Heiti TC, DejaVu Sans, sans-serif">
+<text x="30.00" y="43.00" fill="#F2F7FC" font-size="25" text-anchor="start" font-weight="700">從分壓器看懂負回授</text>
+<text x="769.00" y="42.00" fill="#62E3CE" font-size="16" text-anchor="end" font-weight="600">LOOP   /   01</text>
+<text x="48.00" y="125.00" fill="#F2F7FC" font-size="18" text-anchor="middle" font-weight="600">r</text>
+<path d="M67.00 119.00 L146.00 119.00" fill="none" stroke="#B0C1D5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M146.00 119.00 L138.98 122.84" fill="none" stroke="#B0C1D5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M146.00 119.00 L138.98 115.16" fill="none" stroke="#B0C1D5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="165.00" cy="119.00" r="18" fill="#101D2B" stroke="#B0C1D5" stroke-width="2.6"/>
+<text x="165.00" y="126.00" fill="#F2F7FC" font-size="18" text-anchor="middle" font-weight="600">Σ</text>
+<text x="125.00" y="105.00" fill="#62E3CE" font-size="20" text-anchor="start" font-weight="450">+</text>
+<text x="180.00" y="165.00" fill="#FF938D" font-size="23" text-anchor="start" font-weight="450">−</text>
+<path d="M184.00 119.00 L321.00 119.00" fill="none" stroke="#B0C1D5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M321.00 119.00 L313.98 122.84" fill="none" stroke="#B0C1D5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M321.00 119.00 L313.98 115.16" fill="none" stroke="#B0C1D5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="240.00" y="105.00" fill="#62E3CE" font-size="18" text-anchor="middle" font-weight="600">e = r − vƒ</text>
+<rect x="322" y="89" width="133" height="60" rx="9" fill="#17293A"/>
+<text x="388.00" y="127.00" fill="#F2F7FC" font-size="23" text-anchor="middle" font-weight="600">A(s)</text>
+<path d="M455.00 119.00 L731.00 119.00" fill="none" stroke="#B0C1D5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M731.00 119.00 L723.98 122.84" fill="none" stroke="#B0C1D5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M731.00 119.00 L723.98 115.16" fill="none" stroke="#B0C1D5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="749.00" y="125.00" fill="#F2F7FC" font-size="18" text-anchor="middle" font-weight="600">y</text>
+<circle cx="609.00" cy="119.00" r="4" fill="#FFCA75" stroke="#FFCA75" stroke-width="2.6"/>
+<path d="M609 119V201H455" fill="none" stroke="#FFCA75" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="322" y="176" width="133" height="50" rx="9" fill="#17293A"/>
+<text x="388.00" y="208.00" fill="#FFCA75" font-size="24" text-anchor="middle" font-weight="600">β</text>
+<path d="M322.00 201.00 L165.00 201.00" fill="none" stroke="#FFCA75" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M165.00 201.00 L165.00 139.00" fill="none" stroke="#FFCA75" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M165.00 139.00 L168.84 146.02" fill="none" stroke="#FFCA75" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M165.00 139.00 L161.16 146.02" fill="none" stroke="#FFCA75" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="234.00" y="191.00" fill="#FFCA75" font-size="18" text-anchor="middle" font-weight="600">vƒ = βy</text>
+<path d="M30.00 248.00 L770.00 248.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M58 311H155 M155 279L155 360L254 327Z M254 327H362 M312 327V370H293" fill="none" stroke="#B0C1D5" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="39.00" y="323.00" fill="#F2F7FC" font-size="18" text-anchor="start" font-weight="450">r</text>
+<text x="164.00" y="317.00" fill="#62E3CE" font-size="21" text-anchor="start" font-weight="450">+</text>
+<text x="164.00" y="349.00" fill="#FF938D" font-size="22" text-anchor="start" font-weight="450">−</text>
+<text x="364.00" y="333.00" fill="#F2F7FC" font-size="18" text-anchor="start" font-weight="450">y</text>
+<path d="M293,370 L284,370 L275,370 L266,363 L257,377 L248,363 L239,377 L230,363 L221,377 L212,363 L203,370 L194,370 L185,370" fill="none" stroke="#FFCA75" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<text x="252.00" y="357.00" fill="#FFCA75" font-size="18" text-anchor="middle" font-weight="600">R₂</text>
+<path d="M185 370H128V345H155" fill="none" stroke="#FFCA75" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M128,370 L120.833,370 L113.667,370 L106.5,363 L99.3333,377 L92.1667,363 L85,377 L77.8333,363 L70.6667,377 L63.5,363 L56.3333,370 L49.1667,370 L42,370" fill="none" stroke="#FFCA75" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M42.00 370.00 L42.00 381.00" fill="none" stroke="#B0C1D5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M27.00 381.00 L57.00 381.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M32.00 387.00 L52.00 387.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M37.00 393.00 L47.00 393.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="128.00" cy="370.00" r="3.8" fill="#FFCA75" stroke="#FFCA75" stroke-width="2.6"/>
+<text x="82.00" y="356.00" fill="#FFCA75" font-size="18" text-anchor="middle" font-weight="600">R₁</text>
+<rect x="401" y="273" width="368" height="104" rx="9" fill="#17293A"/>
+<text x="427.00" y="309.00" fill="#FFCA75" font-size="22" text-anchor="start" font-weight="450">β = R₁ / (R₁ + R₂)</text>
+<text x="427.00" y="350.00" fill="#F2F7FC" font-size="17" text-anchor="start" font-weight="450">分壓點接負端，輸入電流近似 0。</text>
+<path d="M30.00 401.00 L770.00 401.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="30.00" y="433.00" fill="#B0C1D5" font-size="17" text-anchor="start" font-weight="450">沿上圖走一圈。A 與 β 相乘得到 L，經過減號後，實際返回的倍率為 −L。</text>
+</g></svg>
