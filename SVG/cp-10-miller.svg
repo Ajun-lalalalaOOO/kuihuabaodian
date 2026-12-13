@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="546" viewBox="0 0 800 546" role="img" aria-labelledby="ttl desc"><title id="ttl">米勒補償｜電容跨接在反相級的兩端</title><desc id="desc">訊號先經輸入級到第一節點，再由反相級到第二節點，最後經輸出級。兩節點各有對地電阻與電容，補償電容跨接兩者。</desc>
+<rect x="0" y="0" width="800" height="546" rx="16" fill="#101D2B"/>
+<g font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, PingFang TC, Heiti TC, DejaVu Sans, sans-serif">
+<text x="30.00" y="43.00" fill="#F2F7FC" font-size="25" text-anchor="start" font-weight="700">米勒補償｜電容跨接在反相級的兩端</text>
+<text x="769.00" y="42.00" fill="#62E3CE" font-size="16" text-anchor="end" font-weight="600">COMP   /   10</text>
+<text x="31.00" y="83.00" fill="#B0C1D5" font-size="17" text-anchor="start" font-weight="450">假設反相級在所考慮的頻段滿足</text>
+<text x="316.00" y="83.00" fill="#62E3CE" font-size="19" text-anchor="start" font-weight="600">v₂ = −A₂ v₁，A₂ &gt; 0</text>
+<text x="768.00" y="83.00" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">箭頭為訊號方向</text>
+<text x="41.00" y="205.00" fill="#F2F7FC" font-size="20" text-anchor="middle" font-weight="600">Vᵢ</text>
+<path d="M33.00 221.00 L77.00 221.00" fill="none" stroke="#F2F7FC" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M77.00 221.00 L69.98 224.84" fill="none" stroke="#F2F7FC" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M77.00 221.00 L69.98 217.16" fill="none" stroke="#F2F7FC" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="79" y="191" width="100" height="60" rx="9" fill="#17293A"/>
+<rect x="79" y="191" width="100" height="60" rx="9" stroke="#91BFFF" stroke-width="2" fill="none"/>
+<text x="129.00" y="228.00" fill="#91BFFF" font-size="20" text-anchor="middle" font-weight="600">輸入級</text>
+<path d="M179.00 221.00 L343.00 221.00" fill="none" stroke="#F2F7FC" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M344 167 L456 221 L344 275 Z" fill="#17293A" stroke="#62E3CE" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="383.00" y="229.00" fill="#62E3CE" font-size="23" text-anchor="middle" font-weight="600">−A₂</text>
+<text x="398.00" y="301.00" fill="#62E3CE" font-size="18" text-anchor="middle" font-weight="600">反相級</text>
+<path d="M456.00 221.00 L619.00 221.00" fill="none" stroke="#F2F7FC" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="619" y="191" width="100" height="60" rx="9" fill="#17293A"/>
+<rect x="619" y="191" width="100" height="60" rx="9" stroke="#91BFFF" stroke-width="2" fill="none"/>
+<text x="669.00" y="228.00" fill="#91BFFF" font-size="20" text-anchor="middle" font-weight="600">輸出級</text>
+<path d="M719.00 221.00 L765.00 221.00" fill="none" stroke="#F2F7FC" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M765.00 221.00 L757.98 224.84" fill="none" stroke="#F2F7FC" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M765.00 221.00 L757.98 217.16" fill="none" stroke="#F2F7FC" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<text x="754.00" y="205.00" fill="#F2F7FC" font-size="20" text-anchor="middle" font-weight="600">Vₒ</text>
+<path d="M286.00 221.00 L286.00 134.00" fill="none" stroke="#FFCA75" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="286.00" cy="221.00" r="4.3" fill="#FFCA75" stroke="#FFCA75" stroke-width="1.0"/>
+<path d="M514.00 221.00 L514.00 134.00" fill="none" stroke="#FFCA75" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="514.00" cy="221.00" r="4.3" fill="#FFCA75" stroke="#FFCA75" stroke-width="1.0"/>
+<path d="M286.00 134.00 L392.00 134.00" fill="none" stroke="#FFCA75" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M408.00 134.00 L514.00 134.00" fill="none" stroke="#FFCA75" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M392.00 115.00 L392.00 153.00" fill="none" stroke="#FFCA75" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M408.00 115.00 L408.00 153.00" fill="none" stroke="#FFCA75" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<text x="400.00" y="111.00" fill="#FFCA75" font-size="19" text-anchor="middle" font-weight="600">Cf</text>
+<text x="270.00" y="204.00" fill="#F2F7FC" font-size="21" text-anchor="end" font-weight="650">v₁</text>
+<text x="530.00" y="204.00" fill="#F2F7FC" font-size="21" text-anchor="start" font-weight="650">v₂</text>
+<path d="M215,233 L215,241.167 L215,249.333 L208,257.5 L222,265.667 L208,273.833 L222,282 L208,290.167 L222,298.333 L208,306.5 L215,314.667 L215,322.833 L215,331" fill="none" stroke="#F2F7FC" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M215.00 221.00 L215.00 233.00" fill="none" stroke="#F2F7FC" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="215.00" cy="221.00" r="4.3" fill="#F2F7FC" stroke="#F2F7FC" stroke-width="1.0"/>
+<path d="M200.00 331.00 L230.00 331.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M205.00 337.00 L225.00 337.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M210.00 343.00 L220.00 343.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="181.00" y="284.00" fill="#F2F7FC" font-size="18" text-anchor="middle" font-weight="600">R₁</text>
+<path d="M585,233 L585,241.167 L585,249.333 L578,257.5 L592,265.667 L578,273.833 L592,282 L578,290.167 L592,298.333 L578,306.5 L585,314.667 L585,322.833 L585,331" fill="none" stroke="#F2F7FC" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M585.00 221.00 L585.00 233.00" fill="none" stroke="#F2F7FC" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="585.00" cy="221.00" r="4.3" fill="#F2F7FC" stroke="#F2F7FC" stroke-width="1.0"/>
+<path d="M570.00 331.00 L600.00 331.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M575.00 337.00 L595.00 337.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M580.00 343.00 L590.00 343.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="619.00" y="284.00" fill="#F2F7FC" font-size="18" text-anchor="middle" font-weight="600">R₂</text>
+<path d="M286.00 221.00 L286.00 270.00" fill="none" stroke="#F2F7FC" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M286.00 282.00 L286.00 331.00" fill="none" stroke="#F2F7FC" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M269.00 270.00 L303.00 270.00" fill="none" stroke="#91BFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M269.00 282.00 L303.00 282.00" fill="none" stroke="#91BFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M271.00 331.00 L301.00 331.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M276.00 337.00 L296.00 337.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M281.00 343.00 L291.00 343.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="323.00" y="284.00" fill="#91BFFF" font-size="18" text-anchor="middle" font-weight="600">C₁</text>
+<path d="M514.00 221.00 L514.00 270.00" fill="none" stroke="#F2F7FC" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M514.00 282.00 L514.00 331.00" fill="none" stroke="#F2F7FC" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M497.00 270.00 L531.00 270.00" fill="none" stroke="#91BFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M497.00 282.00 L531.00 282.00" fill="none" stroke="#91BFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M499.00 331.00 L529.00 331.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M504.00 337.00 L524.00 337.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M509.00 343.00 L519.00 343.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="477.00" y="284.00" fill="#91BFFF" font-size="18" text-anchor="middle" font-weight="600">C₂</text>
+<rect x="30" y="369" width="361" height="98" rx="9" fill="#17293A"/>
+<text x="210.00" y="401.00" fill="#62E3CE" font-size="17" text-anchor="middle" font-weight="600">輸入端等效增量</text>
+<text x="210.00" y="441.00" fill="#F2F7FC" font-size="22" text-anchor="middle" font-weight="600">ΔC₁ = Cf (1 + A₂)</text>
+<rect x="409" y="369" width="361" height="98" rx="9" fill="#17293A"/>
+<text x="589.00" y="401.00" fill="#FFCA75" font-size="17" text-anchor="middle" font-weight="600">輸出端等效增量</text>
+<text x="589.00" y="441.00" fill="#F2F7FC" font-size="22" text-anchor="middle" font-weight="600">ΔC₂ = Cf (1 + 1/A₂)</text>
+<path d="M30.00 494.00 L770.00 494.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="30.00" y="526.00" fill="#B0C1D5" font-size="17" text-anchor="start" font-weight="450">兩端反相，跨接電壓為 v₁ − v₂ = (1 + A₂) v₁。節點總電容還要加回原有的 C₁、C₂。</text>
+</g></svg>

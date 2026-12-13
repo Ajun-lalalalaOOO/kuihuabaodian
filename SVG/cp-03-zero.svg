@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="507" viewBox="0 0 800 507" role="img" aria-labelledby="ttl desc"><title id="ttl">消掉 40 kHz，從 400 kHz 倒推主極</title><desc id="desc">78 dB 的前向增益與補償後的折線。12 dB 為迴路交越對應的前向幅值。</desc>
+<rect x="0" y="0" width="800" height="507" rx="16" fill="#101D2B"/>
+<g font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, PingFang TC, Heiti TC, DejaVu Sans, sans-serif">
+<text x="30.00" y="43.00" fill="#F2F7FC" font-size="25" text-anchor="start" font-weight="700">消掉 40 kHz，從 400 kHz 倒推主極</text>
+<text x="769.00" y="42.00" fill="#62E3CE" font-size="16" text-anchor="end" font-weight="600">COMP   /   03</text>
+<path d="M34.00 77.00 L66.00 77.00" fill="none" stroke="#91BFFF" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6" />
+<text x="76.00" y="83.00" fill="#F2F7FC" font-size="17" text-anchor="start" font-weight="450">補償前折線</text>
+<path d="M270.00 77.00 L302.00 77.00" fill="none" stroke="#62E3CE" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="312.00" y="83.00" fill="#F2F7FC" font-size="17" text-anchor="start" font-weight="450">補償後折線</text>
+<path d="M531.00 77.00 L563.00 77.00" fill="none" stroke="#FFCA75" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5" />
+<text x="573.00" y="83.00" fill="#F2F7FC" font-size="17" text-anchor="start" font-weight="450">1 / β 門檻</text>
+<text x="84.00" y="124.00" fill="#B0C1D5" font-size="17" text-anchor="start" font-weight="450">前向增益（dB）</text>
+<text x="758.00" y="124.00" fill="#B0C1D5" font-size="17" text-anchor="end" font-weight="450">f（Hz）</text>
+<path d="M126.85 137.00 L126.85 370.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="126.85" y="396.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="450">200</text>
+<path d="M255.91 137.00 L255.91 370.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="255.91" y="396.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="450">2k</text>
+<path d="M384.97 137.00 L384.97 370.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="384.97" y="396.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="450">20k</text>
+<path d="M552.88 137.00 L552.88 370.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="552.88" y="396.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="450">400k</text>
+<path d="M681.94 137.00 L681.94 370.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="681.94" y="396.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="450">4M</text>
+<path d="M720.79 137.00 L720.79 370.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="720.79" y="396.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="450">8M</text>
+<path d="M88.00 352.74 L748.00 352.74" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="76.00" y="358.74" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">−10</text>
+<path d="M88.00 331.17 L748.00 331.17" fill="none" stroke="#607894" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="76.00" y="337.17" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">0</text>
+<path d="M88.00 305.28 L748.00 305.28" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="76.00" y="311.28" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">12</text>
+<path d="M88.00 266.44 L748.00 266.44" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="76.00" y="272.44" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">30</text>
+<path d="M88.00 223.30 L748.00 223.30" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="76.00" y="229.30" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">50</text>
+<path d="M88.00 180.15 L748.00 180.15" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="76.00" y="186.15" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">70</text>
+<path d="M88.00 162.89 L748.00 162.89" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="76.00" y="168.89" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">78</text>
+<path d="M88.00 137.00 L88.00 370.00" fill="none" stroke="#829BB6" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M88.00 370.00 L748.00 370.00" fill="none" stroke="#829BB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M88.00,162.89 L423.82,162.89 L552.88,206.04 L720.79,318.31 L748.00,345.60" fill="none" stroke="#91BFFF" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6" />
+<path d="M88.00,162.89 L126.85,162.89 L552.88,305.32 L649.67,370.04" fill="none" stroke="#62E3CE" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M88.00 305.28 L748.00 305.28" fill="none" stroke="#FFCA75" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5" />
+<circle cx="423.82" cy="162.89" r="4.4" fill="#101D2B" stroke="#91BFFF" stroke-width="2.6"/>
+<circle cx="552.88" cy="206.04" r="4.4" fill="#101D2B" stroke="#91BFFF" stroke-width="2.6"/>
+<circle cx="681.94" cy="292.33" r="4.4" fill="#101D2B" stroke="#91BFFF" stroke-width="2.6"/>
+<circle cx="720.79" cy="318.22" r="4.4" fill="#101D2B" stroke="#91BFFF" stroke-width="2.6"/>
+<text x="413.82" y="152.89" fill="#91BFFF" font-size="16" text-anchor="start" font-weight="450">40k</text>
+<text x="567.88" y="196.04" fill="#91BFFF" font-size="16" text-anchor="start" font-weight="450">58 dB</text>
+<text x="611.94" y="298.33" fill="#91BFFF" font-size="16" text-anchor="start" font-weight="450">18 dB</text>
+<text x="697.79" y="344.22" fill="#91BFFF" font-size="16" text-anchor="start" font-weight="450">6 dB</text>
+<circle cx="126.85" cy="162.89" r="5" fill="#101D2B" stroke="#62E3CE" stroke-width="2.6"/>
+<circle cx="552.88" cy="305.28" r="5" fill="#101D2B" stroke="#FFCA75" stroke-width="2.6"/>
+<text x="153.00" y="234.00" fill="#62E3CE" font-size="18" text-anchor="start" font-weight="450">−20 dB / dec</text>
+<text x="536.88" y="329.28" fill="#FFCA75" font-size="17" text-anchor="end" font-weight="450">400k</text>
+<path d="M126.85 421.00 L552.88 421.00" fill="none" stroke="#62E3CE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M552.88 421.00 L545.86 424.84" fill="none" stroke="#62E3CE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M126.85 421.00 L133.87 417.16" fill="none" stroke="#62E3CE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M552.88 421.00 L545.86 417.16" fill="none" stroke="#62E3CE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M126.85 421.00 L133.87 424.84" fill="none" stroke="#62E3CE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="567.88" y="427.00" fill="#62E3CE" font-size="18" text-anchor="start" font-weight="450">3.3 個十倍頻</text>
+<path d="M30.00 455.00 L770.00 455.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="30.00" y="487.00" fill="#B0C1D5" font-size="17" text-anchor="start" font-weight="450">先找到補償後的 12 dB，再向左數 66 ÷ 20 = 3.3 段。圖上頻率以 Hz 計。</text>
+</g></svg>

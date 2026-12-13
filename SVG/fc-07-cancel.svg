@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="553" viewBox="0 0 800 553" role="img" aria-labelledby="ttl desc"><title id="ttl">零極補償｜用零點消去原第一極點</title><desc id="desc">補償器在一百加入零點，相消原來的一百極點。主極從零點零一弧度每秒開始下降，經五個十倍頻後，在一千弧度每秒恰好到達零分貝。</desc>
+<rect x="0" y="0" width="800" height="553" rx="16" fill="#101D2B"/>
+<g font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, PingFang TC, Heiti TC, DejaVu Sans, sans-serif">
+<text x="30.00" y="43.00" fill="#F2F7FC" font-size="25" text-anchor="start" font-weight="700">零極補償｜用零點消去原第一極點</text>
+<text x="769.00" y="42.00" fill="#62E3CE" font-size="16" text-anchor="end" font-weight="600">DESIGN   /   07</text>
+<rect x="31" y="67" width="737" height="76" rx="9" fill="#17293A"/>
+<text x="51.00" y="97.00" fill="#91BFFF" font-size="17" text-anchor="start" font-weight="600">原極點 −100</text>
+<text x="206.00" y="97.00" fill="#B0C1D5" font-size="20" text-anchor="start" font-weight="450">＋</text>
+<text x="256.00" y="97.00" fill="#FFCA75" font-size="17" text-anchor="start" font-weight="600">補償零點 −100</text>
+<text x="436.00" y="97.00" fill="#B0C1D5" font-size="21" text-anchor="start" font-weight="450">→</text>
+<text x="510.00" y="97.00" fill="#F2F7FC" font-size="17" text-anchor="start" font-weight="600">相同因子相消</text>
+<text x="51.00" y="128.00" fill="#B0C1D5" font-size="17" text-anchor="start" font-weight="450">相消後的轉角（rad/s）</text>
+<text x="301.00" y="128.00" fill="#62E3CE" font-size="18" text-anchor="start" font-weight="600">0.01</text>
+<text x="373.00" y="128.00" fill="#F2F7FC" font-size="18" text-anchor="start" font-weight="600">、 1k 、 10k</text>
+<path d="M36.00 174.00 L68.00 174.00" fill="none" stroke="#AABBD0" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6" />
+<text x="78.00" y="180.00" fill="#F2F7FC" font-size="17" text-anchor="start" font-weight="450">原放大器</text>
+<path d="M248.00 174.00 L280.00 174.00" fill="none" stroke="#62E3CE" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="290.00" y="180.00" fill="#F2F7FC" font-size="17" text-anchor="start" font-weight="450">補償後</text>
+<text x="759.00" y="180.00" fill="#B0C1D5" font-size="17" text-anchor="end" font-weight="450">均為漸近線，取 β = 1</text>
+<text x="84.00" y="218.00" fill="#B0C1D5" font-size="17" text-anchor="start" font-weight="450">增益（dB）</text>
+<text x="758.00" y="218.00" fill="#B0C1D5" font-size="17" text-anchor="end" font-weight="450">ω（rad/s）</text>
+<path d="M88.00 231.00 L88.00 406.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="88.00" y="432.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="450">0.001</text>
+<path d="M182.29 231.00 L182.29 406.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="182.29" y="432.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="450">0.01</text>
+<path d="M276.57 231.00 L276.57 406.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="276.57" y="432.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="450">0.1</text>
+<path d="M370.86 231.00 L370.86 406.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="370.86" y="432.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="450">1</text>
+<path d="M465.14 231.00 L465.14 406.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="465.14" y="432.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="450">10</text>
+<path d="M559.43 231.00 L559.43 406.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="559.43" y="432.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="450">100</text>
+<path d="M653.71 231.00 L653.71 406.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="653.71" y="432.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="450">1k</text>
+<path d="M748.00 231.00 L748.00 406.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="748.00" y="432.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="450">10k</text>
+<path d="M88.00 395.46 L748.00 395.46" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="76.00" y="401.46" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">−40</text>
+<path d="M88.00 353.29 L748.00 353.29" fill="none" stroke="#607894" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="76.00" y="359.29" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">0</text>
+<path d="M88.00 332.20 L748.00 332.20" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="76.00" y="338.20" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">20</text>
+<path d="M88.00 311.12 L748.00 311.12" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="76.00" y="317.12" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">40</text>
+<path d="M88.00 290.04 L748.00 290.04" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="76.00" y="296.04" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">60</text>
+<path d="M88.00 268.95 L748.00 268.95" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="76.00" y="274.95" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">80</text>
+<path d="M88.00 247.87 L748.00 247.87" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="76.00" y="253.87" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">100</text>
+<path d="M88.00 231.00 L88.00 406.00" fill="none" stroke="#829BB6" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M88.00 406.00 L748.00 406.00" fill="none" stroke="#829BB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M88.00,247.87 L182.29,247.87 L653.71,353.29 L748.00,395.46" fill="none" stroke="#62E3CE" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M88.00,247.87 L559.43,247.87 L653.71,268.95 L748.00,311.12" fill="none" stroke="#AABBD0" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6" />
+<circle cx="182.29" cy="247.87" r="4.7" fill="#101D2B" stroke="#62E3CE" stroke-width="2.6"/>
+<circle cx="276.57" cy="268.95" r="4.7" fill="#101D2B" stroke="#62E3CE" stroke-width="2.6"/>
+<text x="266.57" y="286.95" fill="#62E3CE" font-size="16" text-anchor="end" font-weight="600">80</text>
+<circle cx="370.86" cy="290.04" r="4.7" fill="#101D2B" stroke="#62E3CE" stroke-width="2.6"/>
+<text x="360.86" y="308.04" fill="#62E3CE" font-size="16" text-anchor="end" font-weight="600">60</text>
+<circle cx="465.14" cy="311.12" r="4.7" fill="#101D2B" stroke="#62E3CE" stroke-width="2.6"/>
+<text x="455.14" y="329.12" fill="#62E3CE" font-size="16" text-anchor="end" font-weight="600">40</text>
+<circle cx="559.43" cy="332.20" r="4.7" fill="#101D2B" stroke="#62E3CE" stroke-width="2.6"/>
+<text x="549.43" y="350.20" fill="#62E3CE" font-size="16" text-anchor="end" font-weight="600">20</text>
+<circle cx="653.71" cy="353.29" r="4.7" fill="#101D2B" stroke="#62E3CE" stroke-width="2.6"/>
+<text x="182.29" y="237.87" fill="#62E3CE" font-size="16" text-anchor="middle" font-weight="600">100 dB</text>
+<text x="664.71" y="344.29" fill="#62E3CE" font-size="17" text-anchor="start" font-weight="600">0 dB</text>
+<circle cx="559.43" cy="247.87" r="5.2" fill="#101D2B" stroke="#AABBD0" stroke-width="2.6"/>
+<text x="559.43" y="237.87" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="600">原轉角</text>
+<path d="M182.29 461.00 L653.71 461.00" fill="none" stroke="#62E3CE" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M653.71 461.00 L645.82 465.31" fill="none" stroke="#62E3CE" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M182.29 461.00 L190.18 456.69" fill="none" stroke="#62E3CE" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M653.71 461.00 L645.82 456.69" fill="none" stroke="#62E3CE" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M182.29 461.00 L190.18 465.31" fill="none" stroke="#62E3CE" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="418.00" y="488.00" fill="#62E3CE" font-size="17" text-anchor="middle" font-weight="600">5 個十倍頻，每段下降 20 dB</text>
+<path d="M30.00 501.00 L770.00 501.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="30.00" y="533.00" fill="#B0C1D5" font-size="17" text-anchor="start" font-weight="450">100 rad/s 在補償後的直線中段，斜率維持 −20 dB/dec，直到 1k 才再轉折。</text>
+</g></svg>

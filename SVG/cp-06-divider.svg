@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="552" viewBox="0 0 800 552" role="img" aria-labelledby="ttl desc"><title id="ttl">兩個小題，回授電阻要重新選</title><desc id="desc">左側為純分壓，右側另加串聯一萬歐姆和對地電容。閉迴路十倍與臨界回授使用不同電阻。</desc>
+<rect x="0" y="0" width="800" height="552" rx="16" fill="#101D2B"/>
+<g font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, PingFang TC, Heiti TC, DejaVu Sans, sans-serif">
+<text x="30.00" y="43.00" fill="#F2F7FC" font-size="25" text-anchor="start" font-weight="700">兩個小題，回授電阻要重新選</text>
+<text x="769.00" y="42.00" fill="#62E3CE" font-size="16" text-anchor="end" font-weight="600">COMP   /   06</text>
+<rect x="30" y="72" width="359" height="397" rx="9" fill="#17293A"/>
+<text x="209.00" y="108.00" fill="#FFCA75" font-size="20" text-anchor="middle" font-weight="600">（b）從 β 求 R</text>
+<path d="M105 157v110l91 -55Z" fill="none" stroke="#F2F7FC" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="114.00" y="196.00" fill="#62E3CE" font-size="21" text-anchor="start" font-weight="450">+</text>
+<text x="114.00" y="248.00" fill="#FF938D" font-size="21" text-anchor="start" font-weight="450">−</text>
+<path d="M60.00 190.00 L105.00 190.00" fill="none" stroke="#F2F7FC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="52.00" y="179.00" fill="#B0C1D5" font-size="18" text-anchor="start" font-weight="450">Vs</text>
+<path d="M196.00 212.00 L307.00 212.00" fill="none" stroke="#F2F7FC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="307.00" cy="212.00" r="3.4" fill="#FFCA75" stroke="#FFCA75" stroke-width="2.6"/>
+<text x="307.00" y="195.00" fill="#FFCA75" font-size="18" text-anchor="middle" font-weight="600">Vo</text>
+<path d="M307,212 L307,220.833 L307,229.667 L300,238.5 L314,247.333 L300,256.167 L314,265 L300,273.833 L314,282.667 L300,291.5 L307,300.333 L307,309.167 L307,318" fill="none" stroke="#FFCA75" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<text x="325.00" y="272.00" fill="#FFCA75" font-size="18" text-anchor="start" font-weight="450">R</text>
+<path d="M307 318H72V240H105" fill="none" stroke="#FFCA75" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="307.00" cy="318.00" r="3.4" fill="#FFCA75" stroke="#FFCA75" stroke-width="2.6"/>
+<text x="322.00" y="322.00" fill="#FFCA75" font-size="18" text-anchor="start" font-weight="450">Vf</text>
+<path d="M307,318 L307,324.75 L307,331.5 L300,338.25 L314,345 L300,351.75 L314,358.5 L300,365.25 L314,372 L300,378.75 L307,385.5 L307,392.25 L307,399" fill="none" stroke="#FFCA75" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M292.00 399.00 L322.00 399.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M297.00 405.00 L317.00 405.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M302.00 411.00 L312.00 411.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="284.00" y="368.00" fill="#FFCA75" font-size="17" text-anchor="end" font-weight="450">200 Ω</text>
+<text x="209.00" y="446.00" fill="#F2F7FC" font-size="18" text-anchor="middle" font-weight="600">β = 0.001　R = 199.8 kΩ</text>
+<rect x="410" y="72" width="359" height="397" rx="9" fill="#17293A"/>
+<text x="589.00" y="108.00" fill="#62E3CE" font-size="20" text-anchor="middle" font-weight="600">（c）增益 10，另求 C</text>
+<path d="M485 157v110l91 -55Z" fill="none" stroke="#F2F7FC" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="494.00" y="196.00" fill="#62E3CE" font-size="21" text-anchor="start" font-weight="450">+</text>
+<text x="494.00" y="248.00" fill="#FF938D" font-size="21" text-anchor="start" font-weight="450">−</text>
+<path d="M440.00 190.00 L485.00 190.00" fill="none" stroke="#F2F7FC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="432.00" y="179.00" fill="#B0C1D5" font-size="18" text-anchor="start" font-weight="450">Vs</text>
+<path d="M576,212 L580.917,212 L585.833,212 L590.75,205 L595.667,219 L600.583,205 L605.5,219 L610.417,205 L615.333,219 L620.25,205 L625.167,212 L630.083,212 L635,212" fill="none" stroke="#62E3CE" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M635.00 212.00 L687.00 212.00" fill="none" stroke="#62E3CE" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="604.00" y="191.00" fill="#62E3CE" font-size="16" text-anchor="middle" font-weight="600">10 kΩ</text>
+<path d="M640.00 212.00 L640.00 255.00" fill="none" stroke="#62E3CE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="640.00" cy="212.00" r="3" fill="#62E3CE" stroke="#62E3CE" stroke-width="2.6"/>
+<path d="M622.00 255.00 L658.00 255.00" fill="none" stroke="#62E3CE" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M622.00 266.00 L658.00 266.00" fill="none" stroke="#62E3CE" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M640.00 266.00 L640.00 284.00" fill="none" stroke="#F2F7FC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M625.00 284.00 L655.00 284.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M630.00 290.00 L650.00 290.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M635.00 296.00 L645.00 296.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="600.00" y="268.00" fill="#62E3CE" font-size="18" text-anchor="start" font-weight="450">C</text>
+<circle cx="687.00" cy="212.00" r="3.4" fill="#FFCA75" stroke="#FFCA75" stroke-width="2.6"/>
+<text x="687.00" y="195.00" fill="#FFCA75" font-size="18" text-anchor="middle" font-weight="600">Vo</text>
+<path d="M687,212 L687,220.833 L687,229.667 L680,238.5 L694,247.333 L680,256.167 L694,265 L680,273.833 L694,282.667 L680,291.5 L687,300.333 L687,309.167 L687,318" fill="none" stroke="#FFCA75" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<text x="705.00" y="272.00" fill="#FFCA75" font-size="18" text-anchor="start" font-weight="450">R</text>
+<path d="M687 318H452V240H485" fill="none" stroke="#FFCA75" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="687.00" cy="318.00" r="3.4" fill="#FFCA75" stroke="#FFCA75" stroke-width="2.6"/>
+<text x="702.00" y="322.00" fill="#FFCA75" font-size="18" text-anchor="start" font-weight="450">Vf</text>
+<path d="M687,318 L687,324.75 L687,331.5 L680,338.25 L694,345 L680,351.75 L694,358.5 L680,365.25 L694,372 L680,378.75 L687,385.5 L687,392.25 L687,399" fill="none" stroke="#FFCA75" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M672.00 399.00 L702.00 399.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M677.00 405.00 L697.00 405.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M682.00 411.00 L692.00 411.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="664.00" y="368.00" fill="#FFCA75" font-size="17" text-anchor="end" font-weight="450">200 Ω</text>
+<text x="589.00" y="446.00" fill="#F2F7FC" font-size="18" text-anchor="middle" font-weight="600">β ≈ 0.1　R ≈ 1.8 kΩ</text>
+<path d="M30.00 500.00 L770.00 500.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="30.00" y="532.00" fill="#B0C1D5" font-size="17" text-anchor="start" font-weight="450">右圖從 RC 後面取樣。分壓支路也是輸出負載，是否忽略它會影響主極位置。</text>
+</g></svg>

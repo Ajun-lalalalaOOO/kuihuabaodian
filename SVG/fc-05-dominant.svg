@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="519" viewBox="0 0 800 519" role="img" aria-labelledby="ttl desc"><title id="ttl">新增主極｜兩種回授，各自要降到哪裡？</title><desc id="desc">圖中顯示兩條補償後的開迴路增益漸近線。在原第一極點一百弧度每秒處，單位回授對應零分貝，百分之一回授對應四十分貝。</desc>
+<rect x="0" y="0" width="800" height="519" rx="16" fill="#101D2B"/>
+<g font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, PingFang TC, Heiti TC, DejaVu Sans, sans-serif">
+<text x="30.00" y="43.00" fill="#F2F7FC" font-size="25" text-anchor="start" font-weight="700">新增主極｜兩種回授，各自要降到哪裡？</text>
+<text x="769.00" y="42.00" fill="#62E3CE" font-size="16" text-anchor="end" font-weight="600">DESIGN   /   05</text>
+<path d="M31.00 75.00 L63.00 75.00" fill="none" stroke="#62E3CE" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="73.00" y="81.00" fill="#F2F7FC" font-size="17" text-anchor="start" font-weight="450">β = 1　主極 0.001 rad/s</text>
+<path d="M381.00 75.00 L413.00 75.00" fill="none" stroke="#FFCA75" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6" />
+<text x="423.00" y="81.00" fill="#F2F7FC" font-size="17" text-anchor="start" font-weight="450">β = 0.01　主極 0.1 rad/s</text>
+<text x="84.00" y="124.00" fill="#B0C1D5" font-size="17" text-anchor="start" font-weight="450">補償後的開迴路增益 |Ac|（dB，漸近線）</text>
+<text x="758.00" y="124.00" fill="#B0C1D5" font-size="17" text-anchor="end" font-weight="450">ω（rad/s）</text>
+<path d="M88.00 137.00 L88.00 374.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="88.00" y="400.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="450">0.0001</text>
+<path d="M182.29 137.00 L182.29 374.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="182.29" y="400.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="450">0.001</text>
+<path d="M276.57 137.00 L276.57 374.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="276.57" y="400.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="450">0.01</text>
+<path d="M370.86 137.00 L370.86 374.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="370.86" y="400.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="450">0.1</text>
+<path d="M465.14 137.00 L465.14 374.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="465.14" y="400.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="450">1</text>
+<path d="M559.43 137.00 L559.43 374.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="559.43" y="400.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="450">10</text>
+<path d="M653.71 137.00 L653.71 374.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="653.71" y="400.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="450">100</text>
+<path d="M748.00 137.00 L748.00 374.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="748.00" y="400.00" fill="#B0C1D5" font-size="16" text-anchor="middle" font-weight="450">1k</text>
+<path d="M88.00 358.57 L748.00 358.57" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="76.00" y="364.57" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">−40</text>
+<path d="M88.00 330.53 L748.00 330.53" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="76.00" y="336.53" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">−20</text>
+<path d="M88.00 302.48 L748.00 302.48" fill="none" stroke="#607894" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="76.00" y="308.48" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">0</text>
+<path d="M88.00 274.43 L748.00 274.43" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="76.00" y="280.43" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">20</text>
+<path d="M88.00 246.38 L748.00 246.38" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="76.00" y="252.38" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">40</text>
+<path d="M88.00 218.34 L748.00 218.34" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="76.00" y="224.34" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">60</text>
+<path d="M88.00 190.29 L748.00 190.29" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="76.00" y="196.29" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">80</text>
+<path d="M88.00 162.24 L748.00 162.24" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="76.00" y="168.24" fill="#B0C1D5" font-size="16" text-anchor="end" font-weight="450">100</text>
+<path d="M88.00 137.00 L88.00 374.00" fill="none" stroke="#829BB6" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M88.00 374.00 L748.00 374.00" fill="none" stroke="#829BB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M88.00 302.48 L653.71 302.48" fill="none" stroke="#62E3CE" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 5" />
+<path d="M88.00,162.24 L182.29,162.24 L653.71,302.48 L748.00,358.57" fill="none" stroke="#62E3CE" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="182.29" cy="162.24" r="5.5" fill="#101D2B" stroke="#62E3CE" stroke-width="2.6"/>
+<circle cx="653.71" cy="302.48" r="5.5" fill="#101D2B" stroke="#62E3CE" stroke-width="2.6"/>
+<text x="640.71" y="326.48" fill="#62E3CE" font-size="17" text-anchor="end" font-weight="650">0 dB</text>
+<path d="M88.00 246.38 L653.71 246.38" fill="none" stroke="#FFCA75" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 5" />
+<path d="M88.00,162.24 L370.86,162.24 L653.71,246.38 L748.00,302.48" fill="none" stroke="#FFCA75" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6" />
+<circle cx="370.86" cy="162.24" r="5.5" fill="#101D2B" stroke="#FFCA75" stroke-width="2.6"/>
+<circle cx="653.71" cy="246.38" r="5.5" fill="#101D2B" stroke="#FFCA75" stroke-width="2.6"/>
+<text x="640.71" y="270.38" fill="#FFCA75" font-size="17" text-anchor="end" font-weight="650">40 dB</text>
+<text x="114.00" y="237.38" fill="#FFCA75" font-size="16" text-anchor="start" font-weight="450">β = 0.01 的門檻</text>
+<text x="114.00" y="293.48" fill="#62E3CE" font-size="16" text-anchor="start" font-weight="450">β = 1 的門檻</text>
+<path d="M653.71 162.24 L653.71 374.00" fill="none" stroke="#B0C1D5" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 6" />
+<text x="653.71" y="158.24" fill="#F2F7FC" font-size="17" text-anchor="middle" font-weight="600">原第一極點</text>
+<rect x="39" y="418" width="722" height="35" rx="9" fill="#17293A"/>
+<text x="400.00" y="442.00" fill="#F2F7FC" font-size="18" text-anchor="middle" font-weight="600">交越條件　|Ac β| = 1　　對應　20 log₁₀ |Ac| = −20 log₁₀ β</text>
+<path d="M30.00 467.00 L770.00 467.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="30.00" y="499.00" fill="#B0C1D5" font-size="17" text-anchor="start" font-weight="450">兩條線都在 100 rad/s 達到各自的門檻。換算成迴路增益後，兩者的折線都在此過 0 dB。</text>
+</g></svg>

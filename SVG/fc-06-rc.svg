@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="442" viewBox="0 0 800 442" role="img" aria-labelledby="ttl desc"><title id="ttl">RC 主極｜回授從電阻之後取樣</title><desc id="desc">原放大器輸出先串聯電阻，再從新輸出並聯電容到地。高輸入阻抗的回授網路從新輸出取樣，回到負輸入端。</desc>
+<rect x="0" y="0" width="800" height="442" rx="16" fill="#101D2B"/>
+<g font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, PingFang TC, Heiti TC, DejaVu Sans, sans-serif">
+<text x="30.00" y="43.00" fill="#F2F7FC" font-size="25" text-anchor="start" font-weight="700">RC 主極｜回授從電阻之後取樣</text>
+<text x="769.00" y="42.00" fill="#62E3CE" font-size="16" text-anchor="end" font-weight="600">DESIGN   /   06</text>
+<text x="32.00" y="84.00" fill="#B0C1D5" font-size="17" text-anchor="start" font-weight="450">前向路徑</text>
+<text x="769.00" y="84.00" fill="#B0C1D5" font-size="17" text-anchor="end" font-weight="450">高阻抗負載，忽略放大器輸出阻抗</text>
+<text x="35.00" y="169.00" fill="#F2F7FC" font-size="22" text-anchor="start" font-weight="450">Vᵢ</text>
+<path d="M65.00 161.00 L114.00 161.00" fill="none" stroke="#F2F7FC" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M114.00 161.00 L106.98 164.84" fill="none" stroke="#F2F7FC" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M114.00 161.00 L106.98 157.16" fill="none" stroke="#F2F7FC" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="140.00" cy="161.00" r="24" fill="#17293A" stroke="#F2F7FC" stroke-width="2.2"/>
+<text x="140.00" y="169.00" fill="#F2F7FC" font-size="21" text-anchor="middle" font-weight="600">Σ</text>
+<text x="97.00" y="148.00" fill="#F2F7FC" font-size="22" text-anchor="start" font-weight="450">+</text>
+<text x="151.00" y="208.00" fill="#FFCA75" font-size="23" text-anchor="start" font-weight="450">−</text>
+<path d="M164.00 161.00 L220.00 161.00" fill="none" stroke="#F2F7FC" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M220.00 161.00 L212.98 164.84" fill="none" stroke="#F2F7FC" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M220.00 161.00 L212.98 157.16" fill="none" stroke="#F2F7FC" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="191.00" y="148.00" fill="#B0C1D5" font-size="18" text-anchor="middle" font-weight="600">e</text>
+<rect x="222" y="128" width="113" height="66" rx="9" fill="#17293A"/>
+<rect x="222" y="128" width="113" height="66" rx="9" stroke="#91BFFF" stroke-width="2" fill="none"/>
+<text x="278.50" y="168.00" fill="#91BFFF" font-size="23" text-anchor="middle" font-weight="600">A(s)</text>
+<path d="M335.00 161.00 L418.00 161.00" fill="none" stroke="#F2F7FC" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="378.00" cy="161.00" r="4.5" fill="#91BFFF" stroke="#91BFFF" stroke-width="1"/>
+<text x="378.00" y="142.00" fill="#91BFFF" font-size="22" text-anchor="middle" font-weight="600">Vₒ</text>
+<path d="M418,161 L427.083,161 L436.167,161 L445.25,154 L454.333,168 L463.417,154 L472.5,168 L481.583,154 L490.667,168 L499.75,154 L508.833,161 L517.917,161 L527,161" fill="none" stroke="#F2F7FC" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<text x="472.00" y="142.00" fill="#F2F7FC" font-size="21" text-anchor="middle" font-weight="600">R</text>
+<path d="M527.00 161.00 L727.00 161.00" fill="none" stroke="#F2F7FC" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="558.00" cy="161.00" r="4.5" fill="#62E3CE" stroke="#62E3CE" stroke-width="1"/>
+<path d="M558.00 161.00 L558.00 229.00" fill="none" stroke="#F2F7FC" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M537.00 229.00 L579.00 229.00" fill="none" stroke="#62E3CE" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M537.00 241.00 L579.00 241.00" fill="none" stroke="#62E3CE" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M558.00 241.00 L558.00 283.00" fill="none" stroke="#F2F7FC" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M543.00 283.00 L573.00 283.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M548.00 289.00 L568.00 289.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M553.00 295.00 L563.00 295.00" fill="none" stroke="#B0C1D5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="593.00" y="242.00" fill="#62E3CE" font-size="22" text-anchor="start" font-weight="450">C</text>
+<circle cx="727.00" cy="161.00" r="5.5" fill="#101D2B" stroke="#62E3CE" stroke-width="2.5"/>
+<text x="727.00" y="142.00" fill="#62E3CE" font-size="22" text-anchor="middle" font-weight="600">Vₒ′</text>
+<path d="M673.00 161.00 L673.00 338.00" fill="none" stroke="#FFCA75" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="673.00" cy="161.00" r="4.5" fill="#FFCA75" stroke="#FFCA75" stroke-width="1"/>
+<path d="M673.00 338.00 L440.00 338.00" fill="none" stroke="#FFCA75" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M440.00 338.00 L447.02 334.16" fill="none" stroke="#FFCA75" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M440.00 338.00 L447.02 341.84" fill="none" stroke="#FFCA75" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="326" y="309" width="112" height="58" rx="9" fill="#17293A"/>
+<rect x="326" y="309" width="112" height="58" rx="9" stroke="#FFCA75" stroke-width="2" fill="none"/>
+<text x="382.00" y="345.00" fill="#FFCA75" font-size="23" text-anchor="middle" font-weight="600">β</text>
+<path d="M326.00 338.00 L140.00 338.00" fill="none" stroke="#FFCA75" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M140.00 338.00 L140.00 187.00" fill="none" stroke="#FFCA75" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M140.00 187.00 L143.84 194.02" fill="none" stroke="#FFCA75" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M140.00 187.00 L136.16 194.02" fill="none" stroke="#FFCA75" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+<text x="548.00" y="327.00" fill="#FFCA75" font-size="17" text-anchor="middle" font-weight="600">高阻抗取樣</text>
+<text x="219.00" y="325.00" fill="#FFCA75" font-size="18" text-anchor="middle" font-weight="600">Vf = βVₒ′</text>
+<rect x="210" y="219" width="265" height="53" rx="9" fill="#17293A"/>
+<text x="342.00" y="252.00" fill="#F2F7FC" font-size="18" text-anchor="middle" font-weight="600">Vₒ′ / Vₒ = 1 / (1 + sRC)</text>
+<path d="M30.00 390.00 L770.00 390.00" fill="none" stroke="#33475B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="30.00" y="422.00" fill="#B0C1D5" font-size="17" text-anchor="start" font-weight="450">擾動從 Vₒ′ 經 β 回到減號端，整圈含 RC。若改從 Vₒ 取樣，這一段 RC 便在迴路外。</text>
+</g></svg>

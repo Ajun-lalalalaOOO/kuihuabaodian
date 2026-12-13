@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02 負回授與穩定性｜概念與逐步解題.md",
+                "file": "01 頻率響應與波德圖｜逐步解題.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "02 負回授與穩定性｜概念與逐步解題"
+              "title": "01 頻率響應與波德圖｜逐步解題"
             }
           }
         ]
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "bb6597e367803ac7",
@@ -191,27 +192,29 @@
   },
   "active": "c829b967487536af",
   "lastOpenFiles": [
-    "02 負回授與穩定性.md",
     "02 負回授與穩定性｜概念與逐步解題.md",
-    "SVG/fb-08-unstable.svg",
-    "SVG/fb-07-phase.svg",
-    "SVG/fb-06-margins.svg",
-    "SVG/fb-05-return.svg",
-    "SVG/fb-04-three.svg",
-    "SVG/fb-03-two.svg",
-    "SVG/fb-02-one.svg",
-    "SVG/fb-01-loop.svg",
     "01 頻率響應與波德圖｜逐步解題.md",
-    "file:C:/Users/jjtun/Downloads/ai_app.md",
+    "02 負回授與穩定性.md",
+    "自動控制第五章｜從極點讀出響應，再檢查追蹤誤差.md",
+    "04 補償設計與米勒效應｜概念與逐步解題.md",
     "04 補償設計與米勒效應.md",
-    "SVG/04-three-poles.svg",
-    "SVG/04-step.svg",
+    "03 回授設計與頻率補償.md",
+    "SVG/cp-11-split.svg",
+    "SVG/cp-10-miller.svg",
+    "SVG/cp-09-dominant.svg",
+    "SVG/cp-08-target.svg",
+    "SVG/cp-07-load.svg",
+    "SVG/cp-06-divider.svg",
+    "SVG/cp-05-repeat.svg",
+    "SVG/cp-04-cross.svg",
+    "SVG/cp-03-zero.svg",
+    "SVG/cp-02-loop.svg",
+    "03 回授設計與頻率補償｜概念與逐步解題.md",
+    "file:C:/Users/jjtun/Downloads/ai_app.md",
     "file:C:/Users/jjtun/AppData/Local/Temp/56f3b39e-5f72-4738-b64d-e4077e2e348e_12月7日_補償設計與米勒效應_Obsidian.zip.48e/1207_補償設計與米勒效應/04 補償設計與米勒效應.md",
     "01 頻率響應與波德圖.md",
     "SVG",
     "新建文件夹",
-    "自動控制第五章｜從極點讀出響應，再檢查追蹤誤差.md",
-    "03 回授設計與頻率補償.md",
     "file:C:/Users/jjtun/AppData/Local/Temp/f6c43571-109b-4b88-9d47-d3b174ccba7c_自動控制課堂筆記_SVG版.zip.自動控制課堂筆記_SVG版.zip/自動控制課堂筆記_SVG版/01 頻率響應與波德圖.md",
     "第一份_頻率響應與波德圖_原圖重讀.md",
     "2026-12-03.md",
