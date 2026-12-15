@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "bb6597e367803ac7",
@@ -191,10 +192,13 @@
   },
   "active": "226e7dc7135651a3",
   "lastOpenFiles": [
-    "code_artifact_1.md",
-    "Comm-05_隨機變數與隨機程序.md",
     "CH05_study_record.md",
+    "自動控制第五章｜從極點讀出響應，再檢查追蹤誤差.md",
     "5.md",
+    "code_artifact_1.md",
+    "Comm-08_基頻脈衝傳輸(1).md",
+    "Comm-07_類比訊號的數位表示(1).md",
+    "Comm-05_隨機變數與隨機程序.md",
     "01 傅立葉理論補充.md",
     "01 通訊系統自學與解題.md",
     "file:C:/Users/jjtun/AppData/Local/Temp/24aeaf2b-2e83-473f-908a-f202e7568642_通訊系統_Obsidian教材.zip.通訊系統_Obsidian教材.zip/通訊系統/00 閱讀入口.md",
@@ -213,7 +217,6 @@
     "03 回授設計與頻率補償｜概念與逐步解題.md",
     "02 負回授與穩定性｜概念與逐步解題.md",
     "02 負回授與穩定性.md",
-    "自動控制第五章｜從極點讀出響應，再檢查追蹤誤差.md",
     "04 補償設計與米勒效應.md",
     "03 回授設計與頻率補償.md",
     "file:C:/Users/jjtun/Downloads/ai_app.md",
