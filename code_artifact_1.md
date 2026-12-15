@@ -85,7 +85,6 @@
 
 ## 5.2 機率 (Probability)
 
-```
 <svg viewBox="0 0 600 320" width="100%" xmlns="http://www.w3.org/2000/svg" style="background:#fff; border:1px solid #eee; border-radius:6px;">
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
@@ -109,7 +108,8 @@
   <text x="115" y="198" font-size="13" font-style="italic" font-family="serif">sₖ</text>
   <circle cx="85" cy="240" r="3.5" fill="#111" />
   <circle cx="125" cy="230" r="3.5" fill="#111" />
-```
+
+
 
 事件
 ℰ
@@ -219,7 +219,7 @@ P
 
 * 此通道為對稱（symmetric）的，這表示傳送符號 0 時接收到符號 1 的機率，與傳送符號 1 時接收到符號 0 的機率相同。
 
-```
+
 <svg viewBox="0 0 460 220" width="80%" xmlns="http://www.w3.org/2000/svg" style="background:#fff; border:1px solid #eee; border-radius:6px;">
   <defs>
     <marker id="bscArrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
@@ -229,7 +229,7 @@ P
   
   <line x1="80" y1="50" x2="380" y2="50" stroke="#111" stroke-width="2" />
   <line x1="80" y1="50" x2="235" y2="50" stroke="#111" stroke-width="2" marker-end="url(#bscArrow)" />
-```
+
 
 A₀
 A₁
