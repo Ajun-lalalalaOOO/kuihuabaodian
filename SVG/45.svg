@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 416" width="960" height="416" role="img" font-family="Microsoft JhengHei, Noto Sans TC, Arial, sans-serif"><title>週期 0.5 秒的衝激梳</title><desc>各箭頭表示衝激的積分權重。時域每 0.5 秒一根，頻域每 2 Hz 一根。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#192D44"/></marker></defs>
+<rect x="0.00" y="0.00" width="960.00" height="416.00" fill="#FCFDFE" stroke="none" stroke-width="1.5" rx="10"/>
+<rect x="0.00" y="0.00" width="10.00" height="416.00" fill="#005CA8" stroke="none" stroke-width="1.5" rx="0"/>
+<text x="36.00" y="39.00" font-size="25" fill="#192D44" font-weight="700" text-anchor="start">45   /   週期 0.5 秒的衝激梳</text>
+<text x="37.00" y="69.00" font-size="17" fill="#53687C" font-weight="500" text-anchor="start">各箭頭表示衝激的積分權重。時域每 0.5 秒一根，頻域每 2 Hz 一根。</text>
+<path d="M35.00,86.00 L927.00,86.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="91.00" y="120.00" font-size="17" fill="#192D44" font-weight="700" text-anchor="start">時域權重</text>
+<rect x="91.00" y="137.00" width="352.00" height="205.00" fill="#FFFFFF" stroke="#D4DFE8" stroke-width="1.5" rx="0"/>
+<path d="M111.71,137.00 L111.71,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="111.71" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">−1.5</text>
+<path d="M163.47,137.00 L163.47,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="163.47" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">−1</text>
+<path d="M215.24,137.00 L215.24,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="215.24" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">−0.5</text>
+<path d="M267.00,137.00 L267.00,342.00" stroke="#53687C" stroke-width="1.25" fill="none"/>
+<text x="267.00" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">0</text>
+<path d="M318.76,137.00 L318.76,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="318.76" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">0.5</text>
+<path d="M370.53,137.00 L370.53,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="370.53" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">1</text>
+<path d="M422.29,137.00 L422.29,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="422.29" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">1.5</text>
+<path d="M91.00,342.00 L443.00,342.00" stroke="#53687C" stroke-width="1.25" fill="none"/>
+<text x="79.00" y="347.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">0</text>
+<path d="M91.00,171.17 L443.00,171.17" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="79.00" y="176.17" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">1</text>
+<text x="267.00" y="394.00" font-size="16" fill="#53687C" font-weight="500" text-anchor="middle">t (s)</text>
+<path d="M111.71,342.00 L111.71,171.17" stroke="#005CA8" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M163.47,342.00 L163.47,171.17" stroke="#005CA8" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M215.24,342.00 L215.24,171.17" stroke="#005CA8" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M267.00,342.00 L267.00,171.17" stroke="#005CA8" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M318.76,342.00 L318.76,171.17" stroke="#005CA8" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M370.53,342.00 L370.53,171.17" stroke="#005CA8" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M422.29,342.00 L422.29,171.17" stroke="#005CA8" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<text x="551.00" y="120.00" font-size="17" fill="#192D44" font-weight="700" text-anchor="start">頻域權重</text>
+<rect x="551.00" y="137.00" width="352.00" height="205.00" fill="#FFFFFF" stroke="#D4DFE8" stroke-width="1.5" rx="0"/>
+<path d="M571.71,137.00 L571.71,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="571.71" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">−6</text>
+<path d="M623.47,137.00 L623.47,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="623.47" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">−4</text>
+<path d="M675.24,137.00 L675.24,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="675.24" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">−2</text>
+<path d="M727.00,137.00 L727.00,342.00" stroke="#53687C" stroke-width="1.25" fill="none"/>
+<text x="727.00" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">0</text>
+<path d="M778.76,137.00 L778.76,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="778.76" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">2</text>
+<path d="M830.53,137.00 L830.53,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="830.53" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">4</text>
+<path d="M882.29,137.00 L882.29,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="882.29" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">6</text>
+<path d="M551.00,342.00 L903.00,342.00" stroke="#53687C" stroke-width="1.25" fill="none"/>
+<text x="539.00" y="347.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">0</text>
+<path d="M551.00,171.17 L903.00,171.17" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="539.00" y="176.17" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">2</text>
+<text x="727.00" y="394.00" font-size="16" fill="#53687C" font-weight="500" text-anchor="middle">f (Hz)</text>
+<path d="M571.71,342.00 L571.71,171.17" stroke="#005CA8" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M623.47,342.00 L623.47,171.17" stroke="#005CA8" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M675.24,342.00 L675.24,171.17" stroke="#005CA8" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M727.00,342.00 L727.00,171.17" stroke="#005CA8" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M778.76,342.00 L778.76,171.17" stroke="#005CA8" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M830.53,342.00 L830.53,171.17" stroke="#005CA8" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<path d="M882.29,342.00 L882.29,171.17" stroke="#005CA8" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+</svg>

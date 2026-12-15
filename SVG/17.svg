@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 535" width="960" height="535" role="img" font-family="Microsoft JhengHei, Noto Sans TC, Arial, sans-serif"><title>TDM 的中心距與淨空隙</title><desc>每路取樣 8 kHz，框長 125 μs。下圖放大前三個時槽，脈寬各為 1 μs。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#192D44"/></marker></defs>
+<rect x="0.00" y="0.00" width="960.00" height="535.00" fill="#FCFDFE" stroke="none" stroke-width="1.5" rx="10"/>
+<rect x="0.00" y="0.00" width="10.00" height="535.00" fill="#005CA8" stroke="none" stroke-width="1.5" rx="0"/>
+<text x="36.00" y="39.00" font-size="25" fill="#192D44" font-weight="700" text-anchor="start">17   /   TDM 的中心距與淨空隙</text>
+<text x="37.00" y="69.00" font-size="17" fill="#53687C" font-weight="500" text-anchor="start">每路取樣 8 kHz，框長 125 μs。下圖放大前三個時槽，脈寬各為 1 μs。</text>
+<path d="M35.00,86.00 L927.00,86.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="75.00" y="124.00" font-size="17" fill="#192D44" font-weight="700" text-anchor="start">全框 25 個時槽，末格為同步</text>
+<rect x="75.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="90.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">1</text>
+<rect x="108.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="123.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">2</text>
+<rect x="141.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="156.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">3</text>
+<rect x="174.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="189.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">4</text>
+<rect x="207.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="222.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">5</text>
+<rect x="240.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="255.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">6</text>
+<rect x="273.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="288.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">7</text>
+<rect x="306.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="321.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">8</text>
+<rect x="339.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="354.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">9</text>
+<rect x="372.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="387.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">10</text>
+<rect x="405.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="420.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">11</text>
+<rect x="438.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="453.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">12</text>
+<rect x="471.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="486.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">13</text>
+<rect x="504.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="519.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">14</text>
+<rect x="537.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="552.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">15</text>
+<rect x="570.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="585.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">16</text>
+<rect x="603.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="618.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">17</text>
+<rect x="636.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="651.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">18</text>
+<rect x="669.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="684.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">19</text>
+<rect x="702.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="717.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">20</text>
+<rect x="735.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="750.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">21</text>
+<rect x="768.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="783.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">22</text>
+<rect x="801.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="816.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">23</text>
+<rect x="834.00" y="144.00" width="31.00" height="42.00" fill="#DDECF6" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="849.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">24</text>
+<rect x="867.00" y="144.00" width="31.00" height="42.00" fill="#FED7BF" stroke="none" stroke-width="1.5" rx="3"/>
+<text x="882.00" y="170.00" font-size="14" fill="#192D44" font-weight="500" text-anchor="middle">S</text>
+<text x="102.00" y="241.00" font-size="17" fill="#192D44" font-weight="700" text-anchor="start">相對振幅</text>
+<rect x="102.00" y="258.00" width="773.00" height="202.00" fill="#FFFFFF" stroke="#D4DFE8" stroke-width="1.5" rx="0"/>
+<path d="M102.00,258.00 L102.00,460.00" stroke="#53687C" stroke-width="1.25" fill="none"/>
+<text x="102.00" y="484.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">0</text>
+<path d="M153.53,258.00 L153.53,460.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="153.53" y="484.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">1</text>
+<path d="M359.67,258.00 L359.67,460.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="359.67" y="484.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">5</text>
+<path d="M411.20,258.00 L411.20,460.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="411.20" y="484.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">6</text>
+<path d="M617.33,258.00 L617.33,460.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="617.33" y="484.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">10</text>
+<path d="M668.87,258.00 L668.87,460.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="668.87" y="484.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">11</text>
+<path d="M875.00,258.00 L875.00,460.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="875.00" y="484.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">15</text>
+<path d="M102.00,460.00 L875.00,460.00" stroke="#53687C" stroke-width="1.25" fill="none"/>
+<text x="90.00" y="465.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">0</text>
+<path d="M102.00,385.19 L875.00,385.19" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="90.00" y="390.19" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">0.5</text>
+<path d="M102.00,310.37 L875.00,310.37" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="90.00" y="315.37" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">1</text>
+<text x="488.50" y="512.00" font-size="16" fill="#53687C" font-weight="500" text-anchor="middle">t (μs)</text>
+<polyline points="102.00,460.00 102.00,340.30 153.53,340.30 153.53,460.00 359.67,460.00" stroke="#005CA8" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M127.77,340.30 L127.77,272.96" stroke="#007665" stroke-width="2.2" fill="none" stroke-dasharray="4 5"/>
+<polyline points="359.67,460.00 359.67,385.19 411.20,385.19 411.20,460.00 617.33,460.00" stroke="#005CA8" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M385.43,385.19 L385.43,272.96" stroke="#007665" stroke-width="2.2" fill="none" stroke-dasharray="4 5"/>
+<polyline points="617.33,460.00 617.33,310.37 668.87,310.37 668.87,460.00 875.00,460.00" stroke="#005CA8" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M643.10,310.37 L643.10,272.96" stroke="#007665" stroke-width="2.2" fill="none" stroke-dasharray="4 5"/>
+<path d="M127.77,286.43 L385.43,286.43" stroke="#007665" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="256.60" y="275.96" font-size="16" fill="#007665" font-weight="500" text-anchor="middle">5 μs</text>
+<path d="M411.20,352.27 L617.33,352.27" stroke="#BB4919" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="514.27" y="340.30" font-size="16" fill="#BB4919" font-weight="500" text-anchor="middle">4 μs</text>
+</svg>

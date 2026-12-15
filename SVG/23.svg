@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 455" width="960" height="455" role="img" font-family="Microsoft JhengHei, Noto Sans TC, Arial, sans-serif"><title>F4 的五個頂點與兩個內部過零點</title><desc>藍線為無雜訊匹配輸出，橘色實點為過零位置。橫軸乘 T，縱軸乘 A²T/4 即可還原。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#192D44"/></marker></defs>
+<rect x="0.00" y="0.00" width="960.00" height="455.00" fill="#FCFDFE" stroke="none" stroke-width="1.5" rx="10"/>
+<rect x="0.00" y="0.00" width="10.00" height="455.00" fill="#005CA8" stroke="none" stroke-width="1.5" rx="0"/>
+<text x="36.00" y="39.00" font-size="25" fill="#192D44" font-weight="700" text-anchor="start">23   /   F4 的五個頂點與兩個內部過零點</text>
+<text x="37.00" y="69.00" font-size="17" fill="#53687C" font-weight="500" text-anchor="start">藍線為無雜訊匹配輸出，橘色實點為過零位置。橫軸乘 T，縱軸乘 A²T/4 即可還原。</text>
+<path d="M35.00,86.00 L927.00,86.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="104.00" y="119.00" font-size="17" fill="#192D44" font-weight="700" text-anchor="start">4y / (A²T)</text>
+<rect x="104.00" y="136.00" width="797.00" height="245.00" fill="#FFFFFF" stroke="#D4DFE8" stroke-width="1.5" rx="0"/>
+<path d="M104.00,136.00 L104.00,381.00" stroke="#53687C" stroke-width="1.25" fill="none"/>
+<text x="104.00" y="405.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">0</text>
+<path d="M303.25,136.00 L303.25,381.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="303.25" y="405.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">0.5</text>
+<path d="M369.67,136.00 L369.67,381.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="369.67" y="405.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">2/3</text>
+<path d="M502.50,136.00 L502.50,381.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="502.50" y="405.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">1</text>
+<path d="M635.33,136.00 L635.33,381.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="635.33" y="405.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">4/3</text>
+<path d="M701.75,136.00 L701.75,381.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="701.75" y="405.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">1.5</text>
+<path d="M901.00,136.00 L901.00,381.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="901.00" y="405.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">2</text>
+<path d="M104.00,364.39 L901.00,364.39" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="92.00" y="369.39" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">−0.5</text>
+<path d="M104.00,295.18 L901.00,295.18" stroke="#53687C" stroke-width="1.25" fill="none"/>
+<text x="92.00" y="300.18" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">0</text>
+<path d="M104.00,225.97 L901.00,225.97" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="92.00" y="230.97" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">0.5</text>
+<path d="M104.00,156.76 L901.00,156.76" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="92.00" y="161.76" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">1</text>
+<text x="502.50" y="433.00" font-size="16" fill="#53687C" font-weight="500" text-anchor="middle">t / T</text>
+<polyline points="104.00,295.18 303.25,364.39 502.50,156.76 701.75,364.39 901.00,295.18" stroke="#005CA8" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="303.25" cy="364.39" r="5" fill="#005CA8" stroke="white" stroke-width="1.2"/>
+<circle cx="502.50" cy="156.76" r="5" fill="#005CA8" stroke="white" stroke-width="1.2"/>
+<circle cx="701.75" cy="364.39" r="5" fill="#005CA8" stroke="white" stroke-width="1.2"/>
+<circle cx="369.67" cy="295.18" r="5" fill="#BB4919" stroke="white" stroke-width="1.2"/>
+<circle cx="635.33" cy="295.18" r="5" fill="#BB4919" stroke="white" stroke-width="1.2"/>
+</svg>

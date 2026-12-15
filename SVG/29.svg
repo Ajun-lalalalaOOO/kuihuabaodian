@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 474" width="960" height="474" role="img" font-family="Microsoft JhengHei, Noto Sans TC, Arial, sans-serif"><title>四階 PAM 以兩個位元決定一個振幅</title><desc>藍線為資料電平，橘虛線是三個判決邊界。橫軸一格 T = 2Tᵦ。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#192D44"/></marker></defs>
+<rect x="0.00" y="0.00" width="960.00" height="474.00" fill="#FCFDFE" stroke="none" stroke-width="1.5" rx="10"/>
+<rect x="0.00" y="0.00" width="10.00" height="474.00" fill="#005CA8" stroke="none" stroke-width="1.5" rx="0"/>
+<text x="36.00" y="39.00" font-size="25" fill="#192D44" font-weight="700" text-anchor="start">29   /   四階 PAM 以兩個位元決定一個振幅</text>
+<text x="37.00" y="69.00" font-size="17" fill="#53687C" font-weight="500" text-anchor="start">藍線為資料電平，橘虛線是三個判決邊界。橫軸一格 T = 2Tᵦ。</text>
+<path d="M35.00,86.00 L927.00,86.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="104.00" y="119.00" font-size="17" fill="#192D44" font-weight="700" text-anchor="start">振幅（相對單位）</text>
+<rect x="104.00" y="136.00" width="797.00" height="264.00" fill="#FFFFFF" stroke="#D4DFE8" stroke-width="1.5" rx="0"/>
+<path d="M104.00,136.00 L104.00,400.00" stroke="#53687C" stroke-width="1.25" fill="none"/>
+<text x="104.00" y="424.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">0</text>
+<path d="M263.40,136.00 L263.40,400.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="263.40" y="424.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">1</text>
+<path d="M422.80,136.00 L422.80,400.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="422.80" y="424.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">2</text>
+<path d="M582.20,136.00 L582.20,400.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="582.20" y="424.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">3</text>
+<path d="M741.60,136.00 L741.60,400.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="741.60" y="424.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">4</text>
+<path d="M901.00,136.00 L901.00,400.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="901.00" y="424.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">5</text>
+<path d="M104.00,380.68 L901.00,380.68" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="92.00" y="385.68" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">−3</text>
+<path d="M104.00,348.49 L901.00,348.49" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="92.00" y="353.49" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">−2</text>
+<path d="M104.00,316.29 L901.00,316.29" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="92.00" y="321.29" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">−1</text>
+<path d="M104.00,284.10 L901.00,284.10" stroke="#53687C" stroke-width="1.25" fill="none"/>
+<text x="92.00" y="289.10" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">0</text>
+<path d="M104.00,251.90 L901.00,251.90" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="92.00" y="256.90" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">1</text>
+<path d="M104.00,219.71 L901.00,219.71" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="92.00" y="224.71" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">2</text>
+<path d="M104.00,187.51 L901.00,187.51" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="92.00" y="192.51" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">3</text>
+<text x="502.50" y="452.00" font-size="16" fill="#53687C" font-weight="500" text-anchor="middle">t / T</text>
+<path d="M104.00,348.49 L901.00,348.49" stroke="#BB4919" stroke-width="2.2" fill="none" stroke-dasharray="7 5"/>
+<path d="M104.00,284.10 L901.00,284.10" stroke="#BB4919" stroke-width="2.2" fill="none" stroke-dasharray="7 5"/>
+<path d="M104.00,219.71 L901.00,219.71" stroke="#BB4919" stroke-width="2.2" fill="none" stroke-dasharray="7 5"/>
+<polyline points="104.00,380.68 263.40,380.68 263.40,187.51 422.80,187.51 422.80,251.90 582.20,251.90 582.20,316.29 741.60,316.29 741.60,251.90 901.00,251.90" stroke="#005CA8" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="183.70" y="164.98" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">00</text>
+<text x="343.10" y="164.98" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">10</text>
+<text x="502.50" y="164.98" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">11</text>
+<text x="661.90" y="164.98" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">01</text>
+<text x="821.30" y="164.98" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">11</text>
+</svg>

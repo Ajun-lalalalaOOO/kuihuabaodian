@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 602" width="960" height="602" role="img" font-family="Microsoft JhengHei, Noto Sans TC, Arial, sans-serif"><title>匹配輸出的符號取決於重疊</title><desc>藍實線 s(u)，橘虛線 s(u + d)。底色由左至右表示同號、異號、同號。振幅已除以 A/2。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#192D44"/></marker></defs>
+<rect x="0.00" y="0.00" width="960.00" height="602.00" fill="#FCFDFE" stroke="none" stroke-width="1.5" rx="10"/>
+<rect x="0.00" y="0.00" width="10.00" height="602.00" fill="#005CA8" stroke="none" stroke-width="1.5" rx="0"/>
+<text x="36.00" y="39.00" font-size="25" fill="#192D44" font-weight="700" text-anchor="start">22   /   匹配輸出的符號取決於重疊</text>
+<text x="37.00" y="69.00" font-size="17" fill="#53687C" font-weight="500" text-anchor="start">藍實線 s(u)，橘虛線 s(u + d)。底色由左至右表示同號、異號、同號。振幅已除以 A/2。</text>
+<path d="M35.00,86.00 L927.00,86.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="105.00" y="119.00" font-size="17" fill="#192D44" font-weight="700" text-anchor="start">d / T = 0.25 ｜ 兩段同號，一段異號</text>
+<rect x="105.00" y="136.00" width="794.00" height="148.00" fill="#FFFFFF" stroke="#D4DFE8" stroke-width="1.5" rx="0"/>
+<path d="M125.89,136.00 L125.89,284.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="125.89" y="308.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">−0.75</text>
+<path d="M230.37,136.00 L230.37,284.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="230.37" y="308.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">−0.5</text>
+<path d="M334.84,136.00 L334.84,284.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="334.84" y="308.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">−0.25</text>
+<path d="M439.32,136.00 L439.32,284.00" stroke="#53687C" stroke-width="1.25" fill="none"/>
+<text x="439.32" y="308.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">0</text>
+<path d="M543.79,136.00 L543.79,284.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="543.79" y="308.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">0.25</text>
+<path d="M648.26,136.00 L648.26,284.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="648.26" y="308.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">0.5</text>
+<path d="M752.74,136.00 L752.74,284.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="752.74" y="308.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">0.75</text>
+<path d="M857.21,136.00 L857.21,284.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="857.21" y="308.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">1</text>
+<path d="M105.00,262.86 L899.00,262.86" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="93.00" y="267.86" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">−1</text>
+<path d="M105.00,210.00 L899.00,210.00" stroke="#53687C" stroke-width="1.25" fill="none"/>
+<text x="93.00" y="215.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">0</text>
+<path d="M105.00,157.14 L899.00,157.14" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="93.00" y="162.14" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">1</text>
+<text x="502.00" y="336.00" font-size="16" fill="#53687C" font-weight="500" text-anchor="middle">u / T</text>
+<rect x="439.32" y="144.46" width="104.47" height="131.09" fill="#D2EFE5" stroke="none" stroke-width="1.5" rx="0"/>
+<rect x="543.79" y="144.46" width="104.47" height="131.09" fill="#FDE0CF" stroke="none" stroke-width="1.5" rx="0"/>
+<rect x="648.26" y="144.46" width="104.47" height="131.09" fill="#D2EFE5" stroke="none" stroke-width="1.5" rx="0"/>
+<path d="M105.00,210.00 L899.00,210.00" stroke="#53687C" stroke-width="1" fill="none"/>
+<polyline points="439.32,210.00 439.32,157.14 648.26,157.14 648.26,262.86 857.21,262.86 857.21,210.00" stroke="#005CA8" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<polyline points="334.84,210.00 334.84,157.14 543.79,157.14 543.79,262.86 752.74,262.86 752.74,210.00" stroke="#BB4919" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="7 5"/>
+<text x="105.00" y="379.00" font-size="17" fill="#192D44" font-weight="700" text-anchor="start">d / T = 0.75 ｜ 僅有異號重疊</text>
+<rect x="105.00" y="396.00" width="794.00" height="148.00" fill="#FFFFFF" stroke="#D4DFE8" stroke-width="1.5" rx="0"/>
+<path d="M125.89,396.00 L125.89,544.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="125.89" y="568.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">−0.75</text>
+<path d="M230.37,396.00 L230.37,544.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="230.37" y="568.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">−0.5</text>
+<path d="M334.84,396.00 L334.84,544.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="334.84" y="568.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">−0.25</text>
+<path d="M439.32,396.00 L439.32,544.00" stroke="#53687C" stroke-width="1.25" fill="none"/>
+<text x="439.32" y="568.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">0</text>
+<path d="M543.79,396.00 L543.79,544.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="543.79" y="568.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">0.25</text>
+<path d="M648.26,396.00 L648.26,544.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="648.26" y="568.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">0.5</text>
+<path d="M752.74,396.00 L752.74,544.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="752.74" y="568.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">0.75</text>
+<path d="M857.21,396.00 L857.21,544.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="857.21" y="568.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">1</text>
+<path d="M105.00,522.86 L899.00,522.86" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="93.00" y="527.86" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">−1</text>
+<path d="M105.00,470.00 L899.00,470.00" stroke="#53687C" stroke-width="1.25" fill="none"/>
+<text x="93.00" y="475.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">0</text>
+<path d="M105.00,417.14 L899.00,417.14" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="93.00" y="422.14" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">1</text>
+<text x="502.00" y="596.00" font-size="16" fill="#53687C" font-weight="500" text-anchor="middle">u / T</text>
+<rect x="439.32" y="404.46" width="104.47" height="131.09" fill="#FDE0CF" stroke="none" stroke-width="1.5" rx="0"/>
+<path d="M105.00,470.00 L899.00,470.00" stroke="#53687C" stroke-width="1" fill="none"/>
+<polyline points="439.32,470.00 439.32,417.14 648.26,417.14 648.26,522.86 857.21,522.86 857.21,470.00" stroke="#005CA8" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<polyline points="125.89,470.00 125.89,417.14 334.84,417.14 334.84,522.86 543.79,522.86 543.79,470.00" stroke="#BB4919" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="7 5"/>
+</svg>

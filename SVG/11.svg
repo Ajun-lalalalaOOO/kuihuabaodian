@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 416" width="960" height="416" role="img" font-family="Microsoft JhengHei, Noto Sans TC, Arial, sans-serif"><title>時間平方，頻域變成兩矩形摺積</title><desc>縱軸均乘以 200。左圖半寬 100 Hz，右圖半寬 200 Hz。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#192D44"/></marker></defs>
+<rect x="0.00" y="0.00" width="960.00" height="416.00" fill="#FCFDFE" stroke="none" stroke-width="1.5" rx="10"/>
+<rect x="0.00" y="0.00" width="10.00" height="416.00" fill="#005CA8" stroke="none" stroke-width="1.5" rx="0"/>
+<text x="36.00" y="39.00" font-size="25" fill="#192D44" font-weight="700" text-anchor="start">11   /   時間平方，頻域變成兩矩形摺積</text>
+<text x="37.00" y="69.00" font-size="17" fill="#53687C" font-weight="500" text-anchor="start">縱軸均乘以 200。左圖半寬 100 Hz，右圖半寬 200 Hz。</text>
+<path d="M35.00,86.00 L927.00,86.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="91.00" y="120.00" font-size="17" fill="#192D44" font-weight="700" text-anchor="start">200 G₁(f)</text>
+<rect x="91.00" y="137.00" width="352.00" height="205.00" fill="#FFFFFF" stroke="#D4DFE8" stroke-width="1.5" rx="0"/>
+<path d="M126.20,137.00 L126.20,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="126.20" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">−200</text>
+<path d="M196.60,137.00 L196.60,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="196.60" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">−100</text>
+<path d="M267.00,137.00 L267.00,342.00" stroke="#53687C" stroke-width="1.25" fill="none"/>
+<text x="267.00" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">0</text>
+<path d="M337.40,137.00 L337.40,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="337.40" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">100</text>
+<path d="M407.80,137.00 L407.80,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="407.80" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">200</text>
+<path d="M91.00,342.00 L443.00,342.00" stroke="#53687C" stroke-width="1.25" fill="none"/>
+<text x="79.00" y="347.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">0</text>
+<path d="M91.00,252.87 L443.00,252.87" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="79.00" y="257.87" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">0.5</text>
+<path d="M91.00,163.74 L443.00,163.74" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="79.00" y="168.74" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">1</text>
+<text x="267.00" y="394.00" font-size="16" fill="#53687C" font-weight="500" text-anchor="middle">f (Hz)</text>
+<polygon points="196.60,342.00 196.60,342.00 196.60,163.74 337.40,163.74 337.40,342.00 337.40,342.00" fill="#C4E6F4" opacity=".72"/>
+<polyline points="196.60,342.00 196.60,163.74 337.40,163.74 337.40,342.00" stroke="#005CA8" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="551.00" y="120.00" font-size="17" fill="#192D44" font-weight="700" text-anchor="start">200 G₂(f)</text>
+<rect x="551.00" y="137.00" width="352.00" height="205.00" fill="#FFFFFF" stroke="#D4DFE8" stroke-width="1.5" rx="0"/>
+<path d="M586.20,137.00 L586.20,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="586.20" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">−200</text>
+<path d="M656.60,137.00 L656.60,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="656.60" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">−100</text>
+<path d="M727.00,137.00 L727.00,342.00" stroke="#53687C" stroke-width="1.25" fill="none"/>
+<text x="727.00" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">0</text>
+<path d="M797.40,137.00 L797.40,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="797.40" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">100</text>
+<path d="M867.80,137.00 L867.80,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="867.80" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">200</text>
+<path d="M551.00,342.00 L903.00,342.00" stroke="#53687C" stroke-width="1.25" fill="none"/>
+<text x="539.00" y="347.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">0</text>
+<path d="M551.00,252.87 L903.00,252.87" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="539.00" y="257.87" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">0.5</text>
+<path d="M551.00,163.74 L903.00,163.74" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="539.00" y="168.74" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">1</text>
+<text x="727.00" y="394.00" font-size="16" fill="#53687C" font-weight="500" text-anchor="middle">f (Hz)</text>
+<polygon points="586.20,342.00 586.20,342.00 727.00,163.74 867.80,342.00 867.80,342.00" fill="#C4E6F4" opacity=".72"/>
+<polyline points="586.20,342.00 727.00,163.74 867.80,342.00" stroke="#005CA8" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 424" width="960" height="424" role="img" font-family="Microsoft JhengHei, Noto Sans TC, Arial, sans-serif"><title>PCM 的三段訊號路徑</title><desc>各列由左至右。中繼器的時鐘由接收波形恢復，控制取樣時刻。方塊示意，無比例。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#192D44"/></marker></defs>
+<rect x="0.00" y="0.00" width="960.00" height="424.00" fill="#FCFDFE" stroke="none" stroke-width="1.5" rx="10"/>
+<rect x="0.00" y="0.00" width="10.00" height="424.00" fill="#005CA8" stroke="none" stroke-width="1.5" rx="0"/>
+<text x="36.00" y="39.00" font-size="25" fill="#192D44" font-weight="700" text-anchor="start">19   /   PCM 的三段訊號路徑</text>
+<text x="37.00" y="69.00" font-size="17" fill="#53687C" font-weight="500" text-anchor="start">各列由左至右。中繼器的時鐘由接收波形恢復，控制取樣時刻。方塊示意，無比例。</text>
+<path d="M35.00,86.00 L927.00,86.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<rect x="47.00" y="121.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="118.80" y="153.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">類比輸入</text>
+<rect x="228.60" y="121.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#007665" stroke-width="1.5" rx="7"/>
+<text x="300.40" y="153.00" font-size="18" fill="#007665" font-weight="700" text-anchor="middle">抗混疊低通</text>
+<path d="M194.60,146.00 L223.60,146.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="410.20" y="121.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#7042A0" stroke-width="1.5" rx="7"/>
+<text x="482.00" y="153.00" font-size="18" fill="#7042A0" font-weight="700" text-anchor="middle">取樣保持</text>
+<path d="M376.20,146.00 L405.20,146.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="591.80" y="121.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="663.60" y="153.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">量化</text>
+<path d="M557.80,146.00 L586.80,146.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="773.40" y="121.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#007665" stroke-width="1.5" rx="7"/>
+<text x="845.20" y="153.00" font-size="18" fill="#007665" font-weight="700" text-anchor="middle">編碼</text>
+<path d="M739.40,146.00 L768.40,146.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="47.00" y="223.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="118.80" y="255.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">受擾碼波</text>
+<rect x="228.60" y="223.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#007665" stroke-width="1.5" rx="7"/>
+<text x="300.40" y="255.00" font-size="18" fill="#007665" font-weight="700" text-anchor="middle">放大等化</text>
+<path d="M194.60,248.00 L223.60,248.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="410.20" y="223.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#7042A0" stroke-width="1.5" rx="7"/>
+<text x="482.00" y="255.00" font-size="18" fill="#7042A0" font-weight="700" text-anchor="middle">時鐘取樣</text>
+<path d="M376.20,248.00 L405.20,248.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="591.80" y="223.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="663.60" y="255.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">電平判決</text>
+<path d="M557.80,248.00 L586.80,248.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="773.40" y="223.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#007665" stroke-width="1.5" rx="7"/>
+<text x="845.20" y="255.00" font-size="18" fill="#007665" font-weight="700" text-anchor="middle">再生</text>
+<path d="M739.40,248.00 L768.40,248.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="47.00" y="325.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="118.80" y="357.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">再生位元串</text>
+<rect x="228.60" y="325.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#007665" stroke-width="1.5" rx="7"/>
+<text x="300.40" y="357.00" font-size="18" fill="#007665" font-weight="700" text-anchor="middle">分組解碼</text>
+<path d="M194.60,350.00 L223.60,350.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="410.20" y="325.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#7042A0" stroke-width="1.5" rx="7"/>
+<text x="482.00" y="357.00" font-size="18" fill="#7042A0" font-weight="700" text-anchor="middle">重建電平</text>
+<path d="M376.20,350.00 L405.20,350.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="591.80" y="325.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="663.60" y="357.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">低通</text>
+<path d="M557.80,350.00 L586.80,350.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="773.40" y="325.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#007665" stroke-width="1.5" rx="7"/>
+<text x="845.20" y="357.00" font-size="18" fill="#007665" font-weight="700" text-anchor="middle">類比輸出</text>
+<path d="M739.40,350.00 L768.40,350.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+</svg>

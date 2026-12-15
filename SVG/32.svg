@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 322" width="960" height="322" role="img" font-family="Microsoft JhengHei, Noto Sans TC, Arial, sans-serif"><title>從發送脈衝到取樣判決</title><desc>各列由左向右。通道雜訊在通道後加入，接收濾波器同時作用於訊號與雜訊。示意圖，無比例。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#192D44"/></marker></defs>
+<rect x="0.00" y="0.00" width="960.00" height="322.00" fill="#FCFDFE" stroke="none" stroke-width="1.5" rx="10"/>
+<rect x="0.00" y="0.00" width="10.00" height="322.00" fill="#005CA8" stroke="none" stroke-width="1.5" rx="0"/>
+<text x="36.00" y="39.00" font-size="25" fill="#192D44" font-weight="700" text-anchor="start">32   /   從發送脈衝到取樣判決</text>
+<text x="37.00" y="69.00" font-size="17" fill="#53687C" font-weight="500" text-anchor="start">各列由左向右。通道雜訊在通道後加入，接收濾波器同時作用於訊號與雜訊。示意圖，無比例。</text>
+<path d="M35.00,86.00 L927.00,86.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<rect x="47.00" y="121.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="118.80" y="153.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">位元 bₖ</text>
+<rect x="228.60" y="121.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#007665" stroke-width="1.5" rx="7"/>
+<text x="300.40" y="153.00" font-size="18" fill="#007665" font-weight="700" text-anchor="middle">映射 aₖ</text>
+<path d="M194.60,146.00 L223.60,146.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="410.20" y="121.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#7042A0" stroke-width="1.5" rx="7"/>
+<text x="482.00" y="153.00" font-size="18" fill="#7042A0" font-weight="700" text-anchor="middle">發送 g(t)</text>
+<path d="M376.20,146.00 L405.20,146.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="591.80" y="121.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="663.60" y="153.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">通道 h(t)</text>
+<path d="M557.80,146.00 L586.80,146.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="773.40" y="121.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#007665" stroke-width="1.5" rx="7"/>
+<text x="845.20" y="153.00" font-size="18" fill="#007665" font-weight="700" text-anchor="middle">加入 w(t)</text>
+<path d="M739.40,146.00 L768.40,146.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="47.00" y="223.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="118.80" y="255.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">接收 x(t)</text>
+<rect x="228.60" y="223.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#007665" stroke-width="1.5" rx="7"/>
+<text x="300.40" y="255.00" font-size="18" fill="#007665" font-weight="700" text-anchor="middle">濾波 c(t)</text>
+<path d="M194.60,248.00 L223.60,248.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="410.20" y="223.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#7042A0" stroke-width="1.5" rx="7"/>
+<text x="482.00" y="255.00" font-size="18" fill="#7042A0" font-weight="700" text-anchor="middle">取樣 y(iT)</text>
+<path d="M376.20,248.00 L405.20,248.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="591.80" y="223.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="663.60" y="255.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">比較門檻</text>
+<path d="M557.80,248.00 L586.80,248.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="773.40" y="223.00" width="143.60" height="51.00" fill="#F2F7FB" stroke="#007665" stroke-width="1.5" rx="7"/>
+<text x="845.20" y="255.00" font-size="18" fill="#007665" font-weight="700" text-anchor="middle">輸出位元</text>
+<path d="M739.40,248.00 L768.40,248.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+</svg>

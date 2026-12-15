@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 681" width="960" height="681" role="img" font-family="Microsoft JhengHei, Noto Sans TC, Arial, sans-serif"><title>六種線路碼的同一位元串</title><desc>每列由上而下為正電平、零、負電平。灰線為零電平，AMI 的第一個 1 取正。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#192D44"/></marker></defs>
+<rect x="0.00" y="0.00" width="960.00" height="681.00" fill="#FCFDFE" stroke="none" stroke-width="1.5" rx="10"/>
+<rect x="0.00" y="0.00" width="10.00" height="681.00" fill="#005CA8" stroke="none" stroke-width="1.5" rx="0"/>
+<text x="36.00" y="39.00" font-size="25" fill="#192D44" font-weight="700" text-anchor="start">16   /   六種線路碼的同一位元串</text>
+<text x="37.00" y="69.00" font-size="17" fill="#53687C" font-weight="500" text-anchor="start">每列由上而下為正電平、零、負電平。灰線為零電平，AMI 的第一個 1 取正。</text>
+<path d="M35.00,86.00 L927.00,86.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="236.00" y="120.00" font-size="19" fill="#005CA8" font-weight="700" text-anchor="middle">1</text>
+<text x="298.00" y="120.00" font-size="19" fill="#005CA8" font-weight="700" text-anchor="middle">0</text>
+<text x="360.00" y="120.00" font-size="19" fill="#005CA8" font-weight="700" text-anchor="middle">1</text>
+<text x="422.00" y="120.00" font-size="19" fill="#005CA8" font-weight="700" text-anchor="middle">1</text>
+<text x="484.00" y="120.00" font-size="19" fill="#005CA8" font-weight="700" text-anchor="middle">0</text>
+<text x="546.00" y="120.00" font-size="19" fill="#005CA8" font-weight="700" text-anchor="middle">0</text>
+<text x="608.00" y="120.00" font-size="19" fill="#005CA8" font-weight="700" text-anchor="middle">0</text>
+<text x="670.00" y="120.00" font-size="19" fill="#005CA8" font-weight="700" text-anchor="middle">1</text>
+<text x="732.00" y="120.00" font-size="19" fill="#005CA8" font-weight="700" text-anchor="middle">1</text>
+<text x="794.00" y="120.00" font-size="19" fill="#005CA8" font-weight="700" text-anchor="middle">0</text>
+<text x="856.00" y="120.00" font-size="19" fill="#005CA8" font-weight="700" text-anchor="middle">1</text>
+<text x="183.00" y="172.00" font-size="16" fill="#192D44" font-weight="700" text-anchor="end">單極 NRZ</text>
+<path d="M205.00,135.00 L205.00,199.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M267.00,135.00 L267.00,199.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M329.00,135.00 L329.00,199.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M391.00,135.00 L391.00,199.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M453.00,135.00 L453.00,199.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M515.00,135.00 L515.00,199.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M577.00,135.00 L577.00,199.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M639.00,135.00 L639.00,199.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M701.00,135.00 L701.00,199.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M763.00,135.00 L763.00,199.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M825.00,135.00 L825.00,199.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M887.00,135.00 L887.00,199.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M205.00,167.00 L887.00,167.00" stroke="#53687C" stroke-width="1" fill="none"/>
+<polyline points="205,144 236,144 236,144 267,144 267,167 298,167 298,167 329,167 329,144 360,144 360,144 391,144 391,144 422,144 422,144 453,144 453,167 484,167 484,167 515,167 515,167 546,167 546,167 577,167 577,167 608,167 608,167 639,167 639,144 670,144 670,144 701,144 701,144 732,144 732,144 763,144 763,167 794,167 794,167 825,167 825,144 856,144 856,144 887,144" fill="none" stroke="#005CA8" stroke-width="3"/>
+<text x="906.00" y="149.00" font-size="14" fill="#53687C" font-weight="500" text-anchor="middle">+</text>
+<text x="906.00" y="172.00" font-size="14" fill="#53687C" font-weight="500" text-anchor="middle">0</text>
+<text x="906.00" y="195.00" font-size="14" fill="#53687C" font-weight="500" text-anchor="middle">−</text>
+<text x="183.00" y="253.00" font-size="16" fill="#192D44" font-weight="700" text-anchor="end">極性 NRZ</text>
+<path d="M205.00,216.00 L205.00,280.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M267.00,216.00 L267.00,280.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M329.00,216.00 L329.00,280.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M391.00,216.00 L391.00,280.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M453.00,216.00 L453.00,280.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M515.00,216.00 L515.00,280.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M577.00,216.00 L577.00,280.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M639.00,216.00 L639.00,280.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M701.00,216.00 L701.00,280.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M763.00,216.00 L763.00,280.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M825.00,216.00 L825.00,280.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M887.00,216.00 L887.00,280.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M205.00,248.00 L887.00,248.00" stroke="#53687C" stroke-width="1" fill="none"/>
+<polyline points="205,225 236,225 236,225 267,225 267,271 298,271 298,271 329,271 329,225 360,225 360,225 391,225 391,225 422,225 422,225 453,225 453,271 484,271 484,271 515,271 515,271 546,271 546,271 577,271 577,271 608,271 608,271 639,271 639,225 670,225 670,225 701,225 701,225 732,225 732,225 763,225 763,271 794,271 794,271 825,271 825,225 856,225 856,225 887,225" fill="none" stroke="#007665" stroke-width="3"/>
+<text x="906.00" y="230.00" font-size="14" fill="#53687C" font-weight="500" text-anchor="middle">+</text>
+<text x="906.00" y="253.00" font-size="14" fill="#53687C" font-weight="500" text-anchor="middle">0</text>
+<text x="906.00" y="276.00" font-size="14" fill="#53687C" font-weight="500" text-anchor="middle">−</text>
+<text x="183.00" y="334.00" font-size="16" fill="#192D44" font-weight="700" text-anchor="end">單極 RZ</text>
+<path d="M205.00,297.00 L205.00,361.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M267.00,297.00 L267.00,361.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M329.00,297.00 L329.00,361.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M391.00,297.00 L391.00,361.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M453.00,297.00 L453.00,361.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M515.00,297.00 L515.00,361.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M577.00,297.00 L577.00,361.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M639.00,297.00 L639.00,361.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M701.00,297.00 L701.00,361.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M763.00,297.00 L763.00,361.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M825.00,297.00 L825.00,361.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M887.00,297.00 L887.00,361.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M205.00,329.00 L887.00,329.00" stroke="#53687C" stroke-width="1" fill="none"/>
+<polyline points="205,306.0 236,306.0 236,329.0 267,329.0 267,329.0 298,329.0 298,329.0 329,329.0 329,306.0 360,306.0 360,329.0 391,329.0 391,306.0 422,306.0 422,329.0 453,329.0 453,329.0 484,329.0 484,329.0 515,329.0 515,329.0 546,329.0 546,329.0 577,329.0 577,329.0 608,329.0 608,329.0 639,329.0 639,306.0 670,306.0 670,329.0 701,329.0 701,306.0 732,306.0 732,329.0 763,329.0 763,329.0 794,329.0 794,329.0 825,329.0 825,306.0 856,306.0 856,329.0 887,329.0" fill="none" stroke="#7042A0" stroke-width="3"/>
+<text x="906.00" y="311.00" font-size="14" fill="#53687C" font-weight="500" text-anchor="middle">+</text>
+<text x="906.00" y="334.00" font-size="14" fill="#53687C" font-weight="500" text-anchor="middle">0</text>
+<text x="906.00" y="357.00" font-size="14" fill="#53687C" font-weight="500" text-anchor="middle">−</text>
+<text x="183.00" y="415.00" font-size="16" fill="#192D44" font-weight="700" text-anchor="end">極性 RZ</text>
+<path d="M205.00,378.00 L205.00,442.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M267.00,378.00 L267.00,442.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M329.00,378.00 L329.00,442.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M391.00,378.00 L391.00,442.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M453.00,378.00 L453.00,442.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M515.00,378.00 L515.00,442.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M577.00,378.00 L577.00,442.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M639.00,378.00 L639.00,442.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M701.00,378.00 L701.00,442.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M763.00,378.00 L763.00,442.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M825.00,378.00 L825.00,442.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M887.00,378.00 L887.00,442.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M205.00,410.00 L887.00,410.00" stroke="#53687C" stroke-width="1" fill="none"/>
+<polyline points="205,387.0 236,387.0 236,410.0 267,410.0 267,433.0 298,433.0 298,410.0 329,410.0 329,387.0 360,387.0 360,410.0 391,410.0 391,387.0 422,387.0 422,410.0 453,410.0 453,433.0 484,433.0 484,410.0 515,410.0 515,433.0 546,433.0 546,410.0 577,410.0 577,433.0 608,433.0 608,410.0 639,410.0 639,387.0 670,387.0 670,410.0 701,410.0 701,387.0 732,387.0 732,410.0 763,410.0 763,433.0 794,433.0 794,410.0 825,410.0 825,387.0 856,387.0 856,410.0 887,410.0" fill="none" stroke="#005CA8" stroke-width="3"/>
+<text x="906.00" y="392.00" font-size="14" fill="#53687C" font-weight="500" text-anchor="middle">+</text>
+<text x="906.00" y="415.00" font-size="14" fill="#53687C" font-weight="500" text-anchor="middle">0</text>
+<text x="906.00" y="438.00" font-size="14" fill="#53687C" font-weight="500" text-anchor="middle">−</text>
+<text x="183.00" y="496.00" font-size="16" fill="#192D44" font-weight="700" text-anchor="end">AMI 歸零</text>
+<path d="M205.00,459.00 L205.00,523.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M267.00,459.00 L267.00,523.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M329.00,459.00 L329.00,523.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M391.00,459.00 L391.00,523.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M453.00,459.00 L453.00,523.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M515.00,459.00 L515.00,523.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M577.00,459.00 L577.00,523.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M639.00,459.00 L639.00,523.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M701.00,459.00 L701.00,523.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M763.00,459.00 L763.00,523.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M825.00,459.00 L825.00,523.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M887.00,459.00 L887.00,523.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M205.00,491.00 L887.00,491.00" stroke="#53687C" stroke-width="1" fill="none"/>
+<polyline points="205,468.0 236,468.0 236,491.0 267,491.0 267,491.0 298,491.0 298,491.0 329,491.0 329,514.0 360,514.0 360,491.0 391,491.0 391,468.0 422,468.0 422,491.0 453,491.0 453,491.0 484,491.0 484,491.0 515,491.0 515,491.0 546,491.0 546,491.0 577,491.0 577,491.0 608,491.0 608,491.0 639,491.0 639,514.0 670,514.0 670,491.0 701,491.0 701,468.0 732,468.0 732,491.0 763,491.0 763,491.0 794,491.0 794,491.0 825,491.0 825,514.0 856,514.0 856,491.0 887,491.0" fill="none" stroke="#007665" stroke-width="3"/>
+<text x="906.00" y="473.00" font-size="14" fill="#53687C" font-weight="500" text-anchor="middle">+</text>
+<text x="906.00" y="496.00" font-size="14" fill="#53687C" font-weight="500" text-anchor="middle">0</text>
+<text x="906.00" y="519.00" font-size="14" fill="#53687C" font-weight="500" text-anchor="middle">−</text>
+<text x="183.00" y="577.00" font-size="16" fill="#192D44" font-weight="700" text-anchor="end">Manchester</text>
+<path d="M205.00,540.00 L205.00,604.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M267.00,540.00 L267.00,604.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M329.00,540.00 L329.00,604.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M391.00,540.00 L391.00,604.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M453.00,540.00 L453.00,604.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M515.00,540.00 L515.00,604.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M577.00,540.00 L577.00,604.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M639.00,540.00 L639.00,604.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M701.00,540.00 L701.00,604.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M763.00,540.00 L763.00,604.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M825.00,540.00 L825.00,604.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M887.00,540.00 L887.00,604.00" stroke="#D4DFE8" stroke-width="1.3" fill="none"/>
+<path d="M205.00,572.00 L887.00,572.00" stroke="#53687C" stroke-width="1" fill="none"/>
+<polyline points="205,549 236,549 236,595 267,595 267,595 298,595 298,549 329,549 329,549 360,549 360,595 391,595 391,549 422,549 422,595 453,595 453,595 484,595 484,549 515,549 515,595 546,595 546,549 577,549 577,595 608,595 608,549 639,549 639,549 670,549 670,595 701,595 701,549 732,549 732,595 763,595 763,595 794,595 794,549 825,549 825,549 856,549 856,595 887,595" fill="none" stroke="#7042A0" stroke-width="3"/>
+<text x="906.00" y="554.00" font-size="14" fill="#53687C" font-weight="500" text-anchor="middle">+</text>
+<text x="906.00" y="577.00" font-size="14" fill="#53687C" font-weight="500" text-anchor="middle">0</text>
+<text x="906.00" y="600.00" font-size="14" fill="#53687C" font-weight="500" text-anchor="middle">−</text>
+<text x="550.00" y="661.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">時間向右，每格為一位元週期 Tᵦ</text>
+</svg>

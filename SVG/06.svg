@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 416" width="960" height="416" role="img" font-family="Microsoft JhengHei, Noto Sans TC, Arial, sans-serif"><title>頻率的密度與實訊號的雙邊功率譜</title><desc>F 在 1 到 3 Hz 間均勻，振幅二次矩 m = 2 V²。兩側各分得 0.5 V²。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#192D44"/></marker></defs>
+<rect x="0.00" y="0.00" width="960.00" height="416.00" fill="#FCFDFE" stroke="none" stroke-width="1.5" rx="10"/>
+<rect x="0.00" y="0.00" width="10.00" height="416.00" fill="#005CA8" stroke="none" stroke-width="1.5" rx="0"/>
+<text x="36.00" y="39.00" font-size="25" fill="#192D44" font-weight="700" text-anchor="start">06   /   頻率的密度與實訊號的雙邊功率譜</text>
+<text x="37.00" y="69.00" font-size="17" fill="#53687C" font-weight="500" text-anchor="start">F 在 1 到 3 Hz 間均勻，振幅二次矩 m = 2 V²。兩側各分得 0.5 V²。</text>
+<path d="M35.00,86.00 L927.00,86.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="91.00" y="120.00" font-size="17" fill="#192D44" font-weight="700" text-anchor="start">頻率密度 (1/Hz)</text>
+<rect x="91.00" y="137.00" width="352.00" height="205.00" fill="#FFFFFF" stroke="#D4DFE8" stroke-width="1.5" rx="0"/>
+<path d="M135.00,137.00 L135.00,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="135.00" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">−3</text>
+<path d="M223.00,137.00 L223.00,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="223.00" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">−1</text>
+<path d="M267.00,137.00 L267.00,342.00" stroke="#53687C" stroke-width="1.25" fill="none"/>
+<text x="267.00" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">0</text>
+<path d="M311.00,137.00 L311.00,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="311.00" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">1</text>
+<path d="M399.00,137.00 L399.00,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="399.00" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">3</text>
+<path d="M91.00,342.00 L443.00,342.00" stroke="#53687C" stroke-width="1.25" fill="none"/>
+<text x="79.00" y="347.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">0</text>
+<path d="M91.00,256.58 L443.00,256.58" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="79.00" y="261.58" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">0.25</text>
+<path d="M91.00,171.17 L443.00,171.17" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="79.00" y="176.17" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">0.5</text>
+<text x="267.00" y="394.00" font-size="16" fill="#53687C" font-weight="500" text-anchor="middle">f (Hz)</text>
+<polygon points="311.00,342.00 311.00,171.17 399.00,171.17 399.00,342.00" fill="#C4E6F4" opacity=".72"/>
+<polyline points="311.00,342.00 311.00,171.17 399.00,171.17 399.00,342.00" stroke="#005CA8" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="551.00" y="120.00" font-size="17" fill="#192D44" font-weight="700" text-anchor="start">功率譜密度 (V²/Hz)</text>
+<rect x="551.00" y="137.00" width="352.00" height="205.00" fill="#FFFFFF" stroke="#D4DFE8" stroke-width="1.5" rx="0"/>
+<path d="M595.00,137.00 L595.00,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="595.00" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">−3</text>
+<path d="M683.00,137.00 L683.00,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="683.00" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">−1</text>
+<path d="M727.00,137.00 L727.00,342.00" stroke="#53687C" stroke-width="1.25" fill="none"/>
+<text x="727.00" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">0</text>
+<path d="M771.00,137.00 L771.00,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="771.00" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">1</text>
+<path d="M859.00,137.00 L859.00,342.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="859.00" y="366.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">3</text>
+<path d="M551.00,342.00 L903.00,342.00" stroke="#53687C" stroke-width="1.25" fill="none"/>
+<text x="539.00" y="347.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">0</text>
+<path d="M551.00,256.58 L903.00,256.58" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="539.00" y="261.58" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">0.25</text>
+<path d="M551.00,171.17 L903.00,171.17" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="539.00" y="176.17" font-size="16" fill="#192D44" font-weight="500" text-anchor="end">0.5</text>
+<text x="727.00" y="394.00" font-size="16" fill="#53687C" font-weight="500" text-anchor="middle">f (Hz)</text>
+<polygon points="771.00,342.00 771.00,256.58 859.00,256.58 859.00,342.00" fill="#C4E6F4" opacity=".72"/>
+<polyline points="771.00,342.00 771.00,256.58 859.00,256.58 859.00,342.00" stroke="#005CA8" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<polygon points="683.00,342.00 683.00,256.58 595.00,256.58 595.00,342.00" fill="#C4E6F4" opacity=".72"/>
+<polyline points="683.00,342.00 683.00,256.58 595.00,256.58 595.00,342.00" stroke="#BB4919" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</svg>

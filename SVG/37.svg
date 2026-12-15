@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 341" width="960" height="341" role="img" font-family="Microsoft JhengHei, Noto Sans TC, Arial, sans-serif"><title>負回授讓本振跟隨輸入相位</title><desc>小角度線性化示意，未按比例。比較點下方是負端，控制電壓經積分形成回授相位。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#192D44"/></marker></defs>
+<rect x="0.00" y="0.00" width="960.00" height="341.00" fill="#FCFDFE" stroke="none" stroke-width="1.5" rx="10"/>
+<rect x="0.00" y="0.00" width="10.00" height="341.00" fill="#005CA8" stroke="none" stroke-width="1.5" rx="0"/>
+<text x="36.00" y="39.00" font-size="25" fill="#192D44" font-weight="700" text-anchor="start">37   /   負回授讓本振跟隨輸入相位</text>
+<text x="37.00" y="69.00" font-size="17" fill="#53687C" font-weight="500" text-anchor="start">小角度線性化示意，未按比例。比較點下方是負端，控制電壓經積分形成回授相位。</text>
+<path d="M35.00,86.00 L927.00,86.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<rect x="48.00" y="128.00" width="145.00" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="120.50" y="160.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">輸入相位</text>
+<rect x="265.00" y="128.00" width="138.00" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="334.00" y="160.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">相位相減</text>
+<rect x="467.00" y="128.00" width="136.00" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="535.00" y="160.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">增益 Kd</text>
+<rect x="670.00" y="128.00" width="187.00" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="763.50" y="160.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">迴路濾波 H</text>
+<path d="M193.00,154.00 L262.00,154.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M403.00,154.00 L464.00,154.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M603.00,154.00 L667.00,154.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M857.00,154.00 L923.00,154.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<rect x="470.00" y="247.00" width="190.00" height="51.00" fill="#F2F7FB" stroke="#007665" stroke-width="1.5" rx="7"/>
+<text x="565.00" y="279.00" font-size="18" fill="#007665" font-weight="700" text-anchor="middle">VCO 積分器</text>
+<path d="M890.00,154.00 L890.00,273.00" stroke="#192D44" stroke-width="2" fill="none"/>
+<path d="M890.00,273.00 L662.00,273.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M470.00,273.00 L333.00,273.00" stroke="#192D44" stroke-width="2" fill="none"/>
+<path d="M333.00,273.00 L333.00,181.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="310.00" y="211.00" font-size="23" fill="#BB4919" font-weight="500" text-anchor="middle">−</text>
+<text x="891.00" y="133.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">v(t)</text>
+</svg>

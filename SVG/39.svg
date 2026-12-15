@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 684" width="960" height="684" role="img" font-family="Microsoft JhengHei, Noto Sans TC, Arial, sans-serif"><title>脈位調變的觸發與分時多工的同步</title><desc>上圖的鋸齒與取樣共用時基。下圖的送、收換向器必須對準同一個槽。方塊示意，未按比例。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#192D44"/></marker></defs>
+<rect x="0.00" y="0.00" width="960.00" height="684.00" fill="#FCFDFE" stroke="none" stroke-width="1.5" rx="10"/>
+<rect x="0.00" y="0.00" width="10.00" height="684.00" fill="#005CA8" stroke="none" stroke-width="1.5" rx="0"/>
+<text x="36.00" y="39.00" font-size="25" fill="#192D44" font-weight="700" text-anchor="start">39   /   脈位調變的觸發與分時多工的同步</text>
+<text x="37.00" y="69.00" font-size="17" fill="#53687C" font-weight="500" text-anchor="start">上圖的鋸齒與取樣共用時基。下圖的送、收換向器必須對準同一個槽。方塊示意，未按比例。</text>
+<path d="M35.00,86.00 L927.00,86.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<text x="43.00" y="122.00" font-size="19" fill="#192D44" font-weight="700" text-anchor="start">A    脈位調變（PPM）</text>
+<rect x="133.00" y="161.00" width="126.00" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="196.00" y="193.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">取樣保持</text>
+<rect x="333.00" y="161.00" width="126.00" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="396.00" y="193.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">加法器</text>
+<rect x="533.00" y="161.00" width="126.00" height="51.00" fill="#F2F7FB" stroke="#BB4919" stroke-width="1.5" rx="7"/>
+<text x="596.00" y="193.00" font-size="18" fill="#BB4919" font-weight="700" text-anchor="middle">負向過零</text>
+<rect x="733.00" y="161.00" width="126.00" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="796.00" y="193.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">脈衝成形</text>
+<path d="M60.00,186.00 L128.00,186.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="96.50" y="172.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">m(t)</text>
+<path d="M259.00,186.00 L328.00,186.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="296.00" y="172.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">u(t)</text>
+<path d="M459.00,186.00 L528.00,186.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="496.00" y="172.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">v(t)</text>
+<path d="M659.00,186.00 L728.00,186.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="696.00" y="172.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">i(t)</text>
+<path d="M859.00,186.00 L916.00,186.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="890.00" y="172.00" font-size="16" fill="#192D44" font-weight="500" text-anchor="middle">s(t)</text>
+<rect x="133.00" y="260.00" width="126.00" height="51.00" fill="#F2F7FB" stroke="#007665" stroke-width="1.5" rx="7"/>
+<text x="196.00" y="292.00" font-size="18" fill="#007665" font-weight="700" text-anchor="middle">脈衝產生器</text>
+<rect x="333.00" y="260.00" width="126.00" height="51.00" fill="#F2F7FB" stroke="#007665" stroke-width="1.5" rx="7"/>
+<text x="396.00" y="292.00" font-size="18" fill="#007665" font-weight="700" text-anchor="middle">下降鋸齒</text>
+<path d="M196.00,260.00 L196.00,217.00" stroke="#007665" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M396.00,260.00 L396.00,217.00" stroke="#007665" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M259.00,285.00 L328.00,285.00" stroke="#007665" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="541.00" y="269.00" font-size="17" fill="#53687C" font-weight="500" text-anchor="start">若鋸齒下降速率為 S，較高的 u(t)</text>
+<text x="541.00" y="298.00" font-size="17" fill="#53687C" font-weight="500" text-anchor="start">要多等 u(t) / S 才越過零點。</text>
+<path d="M35.00,338.00 L927.00,338.00" stroke="#D4DFE8" stroke-width="1.5" fill="none"/>
+<text x="43.00" y="377.00" font-size="19" fill="#192D44" font-weight="700" text-anchor="start">B    分時多工（TDM）</text>
+<text x="103.00" y="435.00" font-size="17" fill="#007665" font-weight="700" text-anchor="middle">抗混疊低通</text>
+<text x="853.00" y="435.00" font-size="17" fill="#007665" font-weight="700" text-anchor="middle">重建低通</text>
+<rect x="54.00" y="454.00" width="102.00" height="51.00" fill="#F2F7FB" stroke="#007665" stroke-width="1.5" rx="7"/>
+<text x="105.00" y="486.00" font-size="18" fill="#007665" font-weight="700" text-anchor="middle">輸入 1</text>
+<rect x="802.00" y="454.00" width="102.00" height="51.00" fill="#F2F7FB" stroke="#007665" stroke-width="1.5" rx="7"/>
+<text x="853.00" y="486.00" font-size="18" fill="#007665" font-weight="700" text-anchor="middle">輸出 1</text>
+<path d="M156.00,479.00 L200.00,524.00" stroke="#192D44" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
+<path d="M759.00,524.00 L797.00,479.00" stroke="#192D44" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
+<rect x="54.00" y="513.00" width="102.00" height="51.00" fill="#F2F7FB" stroke="#007665" stroke-width="1.5" rx="7"/>
+<text x="105.00" y="545.00" font-size="18" fill="#007665" font-weight="700" text-anchor="middle">輸入 2</text>
+<rect x="802.00" y="513.00" width="102.00" height="51.00" fill="#F2F7FB" stroke="#007665" stroke-width="1.5" rx="7"/>
+<text x="853.00" y="545.00" font-size="18" fill="#007665" font-weight="700" text-anchor="middle">輸出 2</text>
+<path d="M156.00,538.00 L200.00,536.00" stroke="#192D44" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
+<path d="M759.00,536.00 L797.00,538.00" stroke="#192D44" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
+<rect x="54.00" y="572.00" width="102.00" height="51.00" fill="#F2F7FB" stroke="#007665" stroke-width="1.5" rx="7"/>
+<text x="105.00" y="604.00" font-size="18" fill="#007665" font-weight="700" text-anchor="middle">輸入 N</text>
+<rect x="802.00" y="572.00" width="102.00" height="51.00" fill="#F2F7FB" stroke="#007665" stroke-width="1.5" rx="7"/>
+<text x="853.00" y="604.00" font-size="18" fill="#007665" font-weight="700" text-anchor="middle">輸出 N</text>
+<path d="M156.00,597.00 L200.00,548.00" stroke="#192D44" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
+<path d="M759.00,548.00 L797.00,597.00" stroke="#192D44" stroke-width="1.7" fill="none" marker-end="url(#arr)"/>
+<rect x="205.00" y="510.00" width="92.00" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="251.00" y="542.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">輪取</text>
+<rect x="329.00" y="510.00" width="82.00" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="370.00" y="542.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">調變</text>
+<rect x="441.00" y="510.00" width="82.00" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="482.00" y="542.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">通道</text>
+<rect x="553.00" y="510.00" width="82.00" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="594.00" y="542.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">解調</text>
+<rect x="665.00" y="510.00" width="94.00" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="712.00" y="542.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">分配</text>
+<path d="M297.00,535.00 L325.00,535.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M411.00,535.00 L437.00,535.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M523.00,535.00 L549.00,535.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M635.00,535.00 L661.00,535.00" stroke="#192D44" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<path d="M251.00,444.00 L251.00,505.00" stroke="#BB4919" stroke-width="2" fill="none" stroke-dasharray="7 4" marker-end="url(#arr)"/>
+<path d="M712.00,444.00 L712.00,505.00" stroke="#BB4919" stroke-width="2" fill="none" stroke-dasharray="7 4" marker-end="url(#arr)"/>
+<path d="M251.00,444.00 L712.00,444.00" stroke="#BB4919" stroke-width="2" fill="none" stroke-dasharray="7 4"/>
+<text x="481.00" y="431.00" font-size="17" fill="#BB4919" font-weight="700" text-anchor="middle">框同步與時槽順序</text>
+<path d="M370.00,610.00 L370.00,565.00" stroke="#007665" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="370.00" y="637.00" font-size="17" fill="#007665" font-weight="500" text-anchor="middle">發送時鐘</text>
+<path d="M594.00,610.00 L594.00,565.00" stroke="#007665" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+<text x="594.00" y="637.00" font-size="17" fill="#007665" font-weight="500" text-anchor="middle">恢復時鐘</text>
+</svg>

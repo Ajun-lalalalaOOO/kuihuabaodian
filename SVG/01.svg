@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" font-family="Microsoft JhengHei, Noto Sans TC, Arial, sans-serif"><title>二元對稱通道</title><desc>實線是正確接收，虛線是翻轉。每個起點的兩個條件機率相加為 1。示意圖，無比例。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#192D44"/></marker></defs>
+<rect x="0.00" y="0.00" width="960.00" height="360.00" fill="#FCFDFE" stroke="none" stroke-width="1.5" rx="10"/>
+<rect x="0.00" y="0.00" width="10.00" height="360.00" fill="#005CA8" stroke="none" stroke-width="1.5" rx="0"/>
+<text x="36.00" y="39.00" font-size="25" fill="#192D44" font-weight="700" text-anchor="start">01   /   二元對稱通道</text>
+<text x="37.00" y="69.00" font-size="17" fill="#53687C" font-weight="500" text-anchor="start">實線是正確接收，虛線是翻轉。每個起點的兩個條件機率相加為 1。示意圖，無比例。</text>
+<path d="M35.00,86.00 L927.00,86.00" stroke="#D4DFE8" stroke-width="1" fill="none"/>
+<rect x="64.00" y="120.00" width="165.00" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="146.50" y="152.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">傳 0   p₀</text>
+<rect x="735.00" y="120.00" width="165.00" height="51.00" fill="#F2F7FB" stroke="#007665" stroke-width="1.5" rx="7"/>
+<text x="817.50" y="152.00" font-size="18" fill="#007665" font-weight="700" text-anchor="middle">收 0   D₀</text>
+<path d="M229.00,145.00 L729.00,145.00" stroke="#005CA8" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<text x="477.00" y="134.00" font-size="18" fill="#005CA8" font-weight="500" text-anchor="middle">1 − p</text>
+<path d="M229.00,145.00 L729.00,290.00" stroke="#BB4919" stroke-width="2.7" fill="none" stroke-dasharray="8 6" marker-end="url(#arr)"/>
+<text x="333.00" y="197.00" font-size="18" fill="#BB4919" font-weight="500" text-anchor="middle">p</text>
+<rect x="64.00" y="265.00" width="165.00" height="51.00" fill="#F2F7FB" stroke="#005CA8" stroke-width="1.5" rx="7"/>
+<text x="146.50" y="297.00" font-size="18" fill="#005CA8" font-weight="700" text-anchor="middle">傳 1   p₁</text>
+<rect x="735.00" y="265.00" width="165.00" height="51.00" fill="#F2F7FB" stroke="#007665" stroke-width="1.5" rx="7"/>
+<text x="817.50" y="297.00" font-size="18" fill="#007665" font-weight="700" text-anchor="middle">收 1   D₁</text>
+<path d="M229.00,290.00 L729.00,290.00" stroke="#005CA8" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<text x="477.00" y="279.00" font-size="18" fill="#005CA8" font-weight="500" text-anchor="middle">1 − p</text>
+<path d="M229.00,290.00 L729.00,145.00" stroke="#BB4919" stroke-width="2.7" fill="none" stroke-dasharray="8 6" marker-end="url(#arr)"/>
+<text x="333.00" y="251.00" font-size="18" fill="#BB4919" font-weight="500" text-anchor="middle">p</text>
+</svg>
