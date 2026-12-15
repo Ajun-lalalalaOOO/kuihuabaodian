@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "code_artifact_1.md",
+                "file": "Comm-05_隨機變數與隨機程序.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "code_artifact_1"
+              "title": "Comm-05_隨機變數與隨機程序"
             }
           }
         ]
@@ -191,6 +191,8 @@
   },
   "active": "226e7dc7135651a3",
   "lastOpenFiles": [
+    "code_artifact_1.md",
+    "Comm-05_隨機變數與隨機程序.md",
     "CH05_study_record.md",
     "5.md",
     "01 傅立葉理論補充.md",
