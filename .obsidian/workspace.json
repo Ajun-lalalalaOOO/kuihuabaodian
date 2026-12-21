@@ -8,49 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "226e7dc7135651a3",
+            "id": "8fb40edd44b4f0bc",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Comm-05_隨機變數與隨機程序.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Comm-05_隨機變數與隨機程序"
-            }
-          },
-          {
-            "id": "2e16f873f8cd38c9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Comm-07_類比訊號的數位表示(1).md",
+                "file": "ch04.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Comm-07_類比訊號的數位表示(1)"
-            }
-          },
-          {
-            "id": "15d460385235732f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Comm-08_基頻脈衝傳輸(1).md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Comm-08_基頻脈衝傳輸(1)"
+              "title": "ch04"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -112,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "bb6597e367803ac7",
@@ -129,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2026-12-03.md",
+                "file": "ch04.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -204,8 +174,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -219,15 +188,19 @@
       "bases:新建数据库": false
     }
   },
-  "active": "15d460385235732f",
+  "active": "8fb40edd44b4f0bc",
   "lastOpenFiles": [
+    "ch07.md",
+    "ch06.md",
+    "ch05.md",
+    "Comm-08_基頻脈衝傳輸(1).md",
+    "ch04.md",
     "Comm-07_類比訊號的數位表示(1).md",
     "Comm-05_隨機變數與隨機程序.md",
     "CH05_study_record.md",
     "自動控制第五章｜從極點讀出響應，再檢查追蹤誤差.md",
     "5.md",
     "code_artifact_1.md",
-    "Comm-08_基頻脈衝傳輸(1).md",
     "01 傅立葉理論補充.md",
     "01 通訊系統自學與解題.md",
     "file:C:/Users/jjtun/AppData/Local/Temp/24aeaf2b-2e83-473f-908a-f202e7568642_通訊系統_Obsidian教材.zip.通訊系統_Obsidian教材.zip/通訊系統/00 閱讀入口.md",
@@ -255,11 +228,7 @@
     "新建文件夹",
     "file:C:/Users/jjtun/AppData/Local/Temp/f6c43571-109b-4b88-9d47-d3b174ccba7c_自動控制課堂筆記_SVG版.zip.自動控制課堂筆記_SVG版.zip/自動控制課堂筆記_SVG版/01 頻率響應與波德圖.md",
     "第一份_頻率響應與波德圖_原圖重讀.md",
-    "2026-12-03.md",
-    "fig2.md",
-    "未命名.md",
     "新建 文本文档.txt",
-    "MANBO.md",
     "MANBO"
   ]
 }
